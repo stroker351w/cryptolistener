@@ -1,74 +1,74 @@
 {
-  "fetched_at": "2026-12-04T16:54:55.482274+00:00",
+  "fetched_at": "2026-12-04T23:51:00.283321+00:00",
   "coins": [
     {
       "symbol": "BTC",
       "name": "Bitcoin",
-      "price": 50650,
-      "change_24h": -6.58626,
+      "price": 45503,
+      "change_24h": -14.19919,
       "market_cap_rank": 1
     },
     {
       "symbol": "ETH",
       "name": "Ethereum",
-      "price": 1553.01,
-      "change_24h": -3.94398,
+      "price": 1425.79,
+      "change_24h": -11.83316,
       "market_cap_rank": 2
     },
     {
       "symbol": "BNB",
       "name": "BNB",
-      "price": 495.54,
-      "change_24h": -5.57352,
+      "price": 430.94,
+      "change_24h": -17.18697,
       "market_cap_rank": 3
     },
     {
       "symbol": "XRP",
       "name": "XRP",
-      "price": 0.802236,
-      "change_24h": -8.93938,
+      "price": 0.733371,
+      "change_24h": -13.80427,
       "market_cap_rank": 4
     },
     {
       "symbol": "SOL",
       "name": "Solana",
-      "price": 64.21,
-      "change_24h": -6.26889,
+      "price": 57.84,
+      "change_24h": -16.17392,
       "market_cap_rank": 5
     },
     {
       "symbol": "TRX",
       "name": "TRON",
-      "price": 0.279702,
-      "change_24h": -1.41358,
+      "price": 0.265817,
+      "change_24h": -5.9974,
       "market_cap_rank": 6
     },
     {
       "symbol": "ZEC",
       "name": "Zcash",
-      "price": 893.72,
-      "change_24h": -0.2499,
+      "price": 911.34,
+      "change_24h": -3.73694,
       "market_cap_rank": 7
     },
     {
       "symbol": "HYPE",
       "name": "Hyperliquid",
-      "price": 62.17,
-      "change_24h": -5.45875,
+      "price": 61.73,
+      "change_24h": -5.45579,
       "market_cap_rank": 8
-    },
-    {
-      "symbol": "DOGE",
-      "name": "Dogecoin",
-      "price": 0.054973,
-      "change_24h": -2.12188,
-      "market_cap_rank": 9
     },
     {
       "symbol": "LEO",
       "name": "LEO Token",
-      "price": 9.18,
-      "change_24h": 1.5953,
+      "price": 8.65,
+      "change_24h": -5.68408,
+      "market_cap_rank": 9
+    },
+    {
+      "symbol": "DOGE",
+      "name": "Dogecoin",
+      "price": 0.04687531,
+      "change_24h": -17.04271,
       "market_cap_rank": 10
     }
   ]
