@@ -1,5 +1,95 @@
 [
   {
+    "source": "CryptoPotato",
+    "title": "Bitcoin’s Biggest Enemy Is Winning, but Santiment Sees a Potential Bullish Twist",
+    "link": "https://cryptopotato.com/bitcoins-biggest-enemy-is-winning-but-santiment-sees-a-potential-bullish-twist/",
+    "summary": "The greenback has surged to a 21-month high while BTC continues to struggle below $50,000. History points to a reversal, though.",
+    "published": "2026-12-19T10:19:12+00:00",
+    "regulatory": false,
+    "institutional": false,
+    "category": "sentiment"
+  },
+  {
+    "source": "The Defiant",
+    "title": "Panoptic Halts V2 Options Markets After Funds Drained",
+    "link": "https://thedefiant.io/news/hacks/panoptic-halts-v2-options-markets-after-funds-drained",
+    "summary": "Security firm SlowMist estimated losses at about $404,500. Ethereum records show a wallet linked to the incident deposited 231.1 ETH into Tornado Cash.",
+    "published": "2026-12-19T08:55:43+00:00",
+    "regulatory": false,
+    "institutional": false,
+    "category": "event"
+  },
+  {
+    "source": "CryptoPotato",
+    "title": "Ethereum Drops 23 Proposals From Hegotá to Focus on Quantum Defense as Bittensor Goes Live",
+    "link": "https://cryptopotato.com/ethereum-drops-23-proposals-from-hegota-to-focus-on-quantum-defense-as-bittensor-goes-live/",
+    "summary": "Bittensor's validators already sign blocks with post-quantum keys, while regular wallet stay classical, backed by an emergency brake.",
+    "published": "2026-12-19T08:40:10+00:00",
+    "regulatory": false,
+    "institutional": false,
+    "category": "event"
+  },
+  {
+    "source": "CryptoSlate",
+    "title": "Why Evernorth needed 20 million more XRP just to stand still",
+    "link": "https://cryptoslate.com/why-evernorth-needed-20-million-more-xrp-just-to-stand-still/",
+    "summary": "Anyone holding 100 shares of Evernorth when the company completed its public merger in October held an indirect claim on roughly 607 XRP inside its corporate treasury. Over the following seven weeks, Evernorth bought roughly 28 million more tokens, nudging the backing behind those same 100 shares up to 616 XRP by the end of… Read the full story on CryptoSlate Understand the crypto stories that mat",
+    "published": "2026-12-19T08:30:39+00:00",
+    "regulatory": false,
+    "institutional": true,
+    "category": "event"
+  },
+  {
+    "source": "CryptoPotato",
+    "title": "“Coming True NOW”: Kiyosaki Calls Another Crash as Old Warnings and Crypto U-Turns Resurface",
+    "link": "https://cryptopotato.com/coming-true-now-kiyosaki-calls-another-crash-as-old-warnings-and-crypto-u-turns-resurface/",
+    "summary": "Is it finally coming to fruition or is this just another classic Robert Kiyosaki rant?",
+    "published": "2026-12-19T07:36:58+00:00",
+    "regulatory": false,
+    "institutional": false,
+    "category": "event"
+  },
+  {
+    "source": "The Block",
+    "title": "Bitcoin’s ‘Waystone’ quantum plan drops Tripwire, old BTC wallets move $92 million, and more",
+    "link": "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197",
+    "summary": "In today's newsletter, Bitcoin developers revise quantum upgrade proposal after community pushback; dormant bitcoin addresses move $92 million after more than a decade; and more.",
+    "published": "2026-12-19T05:30:00+00:00",
+    "regulatory": false,
+    "institutional": false,
+    "category": "event"
+  },
+  {
+    "source": "CryptoPotato",
+    "title": "Longer and Still Painful: Why XRP’s 518-Day Bear Market May Not Be Over Yet",
+    "link": "https://cryptopotato.com/longer-and-still-painful-why-xrps-518-day-bear-market-may-not-be-over-yet/",
+    "summary": "The bear market now is slightly shallower, but the upcoming weeks could be key.",
+    "published": "2026-12-19T05:20:30+00:00",
+    "regulatory": false,
+    "institutional": false,
+    "category": "event"
+  },
+  {
+    "source": "The Defiant",
+    "title": "3Jane Turns to Auctions as Re Works to Reopen Redemptions",
+    "link": "https://thedefiant.io/news/defi/3jane-turns-to-auctions-as-re-works-to-reopen-redemptions",
+    "summary": "USD3 holders will bid for cash by offering to redeem at a discount. Re says it will restore instant reUSD withdrawals as it frees up reinsurance capital.",
+    "published": "2026-12-19T05:19:14+00:00",
+    "regulatory": false,
+    "institutional": false,
+    "category": "event"
+  },
+  {
+    "source": "The Defiant",
+    "title": "Prime Intellect Releases INTELLECT-4 With Open Weights",
+    "link": "https://thedefiant.io/frontier/ai/prime-intellect-releases-intellect-4-with-open-weights",
+    "summary": "The model was trained to delegate subtasks and write summaries that let agent software resume long jobs. Developers can self-host it with vLLM, but the launch recipe calls for multiple data-center GPUs.",
+    "published": "2026-12-19T05:16:54+00:00",
+    "regulatory": false,
+    "institutional": false,
+    "category": "event"
+  },
+  {
     "source": "The Defiant",
     "title": "DeepMind Extends Security Proofs for an Arm Build of libsignal",
     "link": "https://thedefiant.io/frontier/ai/deepmind-extends-security-proofs-for-an-arm-build-of-libsignal",
@@ -205,36 +295,6 @@
     "link": "https://thedefiant.io/frontier/ai/openai-brings-chatgpt-s-skydive-desktop-agent-to-windows",
     "summary": "The rollout is gradual, and a holiday trial offers eligible ChatGPT Plus and Business Standard users up to an hour a week.",
     "published": "2026-12-18T21:47:08+00:00",
-    "regulatory": false,
-    "institutional": false,
-    "category": "event"
-  },
-  {
-    "source": "The Defiant",
-    "title": "EDX Markets to Add SoFiUSD for Trading and Collateral",
-    "link": "https://thedefiant.io/converge/tradfi-and-fintech/edx-markets-to-add-sofiusd-for-trading-and-collateral",
-    "summary": "The deal would give EDX a round-the-clock bank settlement channel and make it a launch partner for SoFi’s interest-bearing deposits for institutions.",
-    "published": "2026-12-18T21:44:43+00:00",
-    "regulatory": false,
-    "institutional": false,
-    "category": "event"
-  },
-  {
-    "source": "The Defiant",
-    "title": "Galaxy Says Wallet Moves Inflated Bitcoin Loss Data",
-    "link": "https://thedefiant.io/news/markets/galaxy-says-wallet-moves-inflated-bitcoin-loss-data",
-    "summary": "Galaxy traced 1.24 million BTC to apparent transfers between wallets controlled by the same owners. Filtering those moves cut its Dec. 16 loss estimate from $7.69 billion to $1.93 billion.",
-    "published": "2026-12-18T21:44:02+00:00",
-    "regulatory": false,
-    "institutional": false,
-    "category": "event"
-  },
-  {
-    "source": "The Defiant",
-    "title": "Spiko Fund Approved for USDe Can Cap Ethena’s Withdrawals",
-    "link": "https://thedefiant.io/news/defi/spiko-fund-approved-for-usde-can-cap-ethena-s-withdrawals",
-    "summary": "Ethena can put up to $1 billion into Spiko’s tokenized fund in 2027. In Sentora’s stress scenario, Ethena could need 21 business days to exit that position if the fund caps withdrawals.",
-    "published": "2026-12-18T21:40:28+00:00",
     "regulatory": false,
     "institutional": false,
     "category": "event"
@@ -518,16 +578,6 @@
     "regulatory": false,
     "institutional": false,
     "category": "event"
-  },
-  {
-    "source": "CryptoSlate",
-    "title": "I’d still keep buying BTC if it fell back to $1. So what scares me about this Bitcoin bear market?",
-    "link": "https://cryptoslate.com/bitcoin-was-also-down-65-this-far-into-the-last-bear-market-why-does-it-feel-so-much-worse-now/",
-    "summary": "Bitcoin has fallen nearly 68% from its peak, and the Fear & Greed Index is lower than it was at the last two cycle lows. Even if Bitcoin falls to $1, I’ll still be buying as long as I can trust the network. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-    "published": "2026-12-18T16:05:42+00:00",
-    "regulatory": false,
-    "institutional": false,
-    "category": "sentiment"
   },
   {
     "source": "Bitcoin Magazine",
@@ -870,16 +920,6 @@
     "category": "event"
   },
   {
-    "source": "CryptoPotato",
-    "title": "Bitcoin Investors Face Worst Month of Losses Since FTX Collapse",
-    "link": "https://cryptopotato.com/bitcoin-investors-face-worst-month-of-losses-since-ftx-collapse/",
-    "summary": "Holders who bought BTC months ago are now selling under cost, and December's losses have already doubled November's full month total.",
-    "published": "2026-12-18T06:51:25+00:00",
-    "regulatory": false,
-    "institutional": false,
-    "category": "event"
-  },
-  {
     "source": "The Block",
     "title": "Jack Dorsey’s Block to pay $964 million to settle DOJ anti-money laundering charges",
     "link": "https://www.theblock.co/news/regulation/2026-12-18-jack-dorsey-block-settle-charges-456074",
@@ -905,16 +945,6 @@
     "link": "https://www.coindesk.com/tech/2026/12/18/bitcoin-developers-pitch-waystone-to-guard-against-quantum-computers",
     "summary": "The draft pairs a stronger elliptic curve with an optional hash-based backup designed to keep future quantum attacks from breaking signatures.",
     "published": "2026-12-18T05:30:56+00:00",
-    "regulatory": false,
-    "institutional": false,
-    "category": "event"
-  },
-  {
-    "source": "CryptoPotato",
-    "title": "What Happens to Bitcoin if Strategy Dumps All Its BTC? 3 AIs Weigh In",
-    "link": "https://cryptopotato.com/what-happens-to-bitcoin-if-strategy-dumps-all-its-btc-3-ais-weigh-in/",
-    "summary": "\"Once the panic selling is over, Bitcoin will still be Bitcoin,\" Perplexity said.",
-    "published": "2026-12-18T05:11:35+00:00",
     "regulatory": false,
     "institutional": false,
     "category": "event"
@@ -980,16 +1010,6 @@
     "category": "event"
   },
   {
-    "source": "CryptoPotato",
-    "title": "US Democrats Put ‘Anti-Crypto Army’ in Charge of Key Committees",
-    "link": "https://cryptopotato.com/us-democrats-put-anti-crypto-army-in-charge-of-key-committees/",
-    "summary": "Brown's new Agriculture role gives him oversight of the CFTC, putting crypto derivatives and prediction markets within his committee's reach.",
-    "published": "2026-12-17T22:37:14+00:00",
-    "regulatory": true,
-    "institutional": false,
-    "category": "event"
-  },
-  {
     "source": "Bitcoin Magazine",
     "title": "Daniel Holbrook: Why Distressed Real Estate Capital Could Flow Into Bitcoin",
     "link": "https://bitcoinmagazine.com/videos/daniel-holbrook-why-distressed-real-estate-capital-could-flow-into-bitcoin",
@@ -1020,16 +1040,6 @@
     "category": "event"
   },
   {
-    "source": "CryptoPotato",
-    "title": "SEC Clarifies Why Certain DeFi Lending Pools Are Not Securities",
-    "link": "https://cryptopotato.com/sec-clarifies-why-certain-defi-lending-pools-are-not-securities/",
-    "summary": "The SEC distinguished permissionless lending pools from crypto yield programs where users are promised repayment and interest.",
-    "published": "2026-12-17T21:04:08+00:00",
-    "regulatory": true,
-    "institutional": false,
-    "category": "event"
-  },
-  {
     "source": "CoinDesk",
     "title": "UBS joins stablecoin reserve race with new fund, plans tokenized shares for 2027",
     "link": "https://www.coindesk.com/business/2026/12/17/ubs-joins-stablecoin-reserve-race-with-new-fund-plans-tokenized-shares-for-2027",
@@ -1048,16 +1058,6 @@
     "regulatory": false,
     "institutional": false,
     "category": "event"
-  },
-  {
-    "source": "The Block",
-    "title": "JPMorgan says bitcoin positioning turns ‘extremely bearish’ amid quantum fears",
-    "link": "https://www.theblock.co/news/markets/2026-12-17-jpmorgan-says-bitcoin-positioning-turns-extremely-bearish-amid-quantum-fears-456018",
-    "summary": "Several of JPMorgan's bitcoin positioning and flow indicators have moved into \"extreme bearish territory\" amid concerns over the threat quantum computing could pose to Bitcoin.",
-    "published": "2026-12-17T20:22:00+00:00",
-    "regulatory": false,
-    "institutional": false,
-    "category": "sentiment"
   },
   {
     "source": "Decrypt",
