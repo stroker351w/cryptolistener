@@ -1,33 +1,223 @@
 [
   {
     "source": "The Defiant",
-    "title": "What Galaxy’s 1,211 BTC Estimate Says About Ledger",
-    "link": "https://thedefiant.io/news/security/what-galaxy-s-1-211-btc-estimate-says-about-ledger",
-    "summary": "Galaxy’s screen did not identify which wallets signed. Ledger says affected Taproot users should update their Bitcoin app before moving funds.",
-    "published": "2026-12-20T23:17:15+00:00",
+    "title": "Texas Sets 15-Year Grid Billing Floor for Large Loads",
+    "link": "https://thedefiant.io/frontier/infrastructure/texas-sets-15-year-grid-billing-floor-for-large-loads",
+    "summary": "Qualifying AI data centers and bitcoin mines served by investor-owned utilities can start owing transmission charges before they draw power.",
+    "published": "2026-12-21T05:20:36+00:00",
+    "regulatory": false,
+    "institutional": false,
+    "category": "event"
+  },
+  {
+    "source": "CoinDesk",
+    "title": "Bitcoin's quantum-exposed supply falls by 1.56 million BTC in a month",
+    "link": "https://www.coindesk.com/markets/2026/12/21/bitcoin-s-quantum-exposed-supply-falls-by-1-56-million-btc-in-a-month",
+    "summary": "The amount of bitcoin held behind publicly revealed keys has fallen about 22%, with large exchanges moving hundreds of thousands of coins into addresses that conceal their keys.",
+    "published": "2026-12-21T05:16:41+00:00",
+    "regulatory": false,
+    "institutional": false,
+    "category": "event"
+  },
+  {
+    "source": "NewsBTC",
+    "title": "Ethereum Reserves on Binance Jump 34% and ETH Still Rallies 15%",
+    "link": "https://www.newsbtc.com/altcoin-news/ethereum-reserves-binance-eth-rally/",
+    "summary": "Binance held 3.9 million ETH on Saturday. Ether closed at $1,564, up nearly 15% in three days, even as trading slowed.",
+    "published": "2026-12-21T05:13:55+00:00",
     "regulatory": false,
     "institutional": false,
     "category": "event"
   },
   {
     "source": "The Defiant",
-    "title": "Zelle’s Solana Demo Previewed Cross-Border Payments",
-    "link": "https://thedefiant.io/converge/tradfi-and-fintech/zelle-s-solana-demo-previewed-cross-border-payments",
-    "summary": "The payments network chose Solana for its cross-border stablecoin and showed how it could keep payment amounts private. It has not announced a launch date for the Solana-based service.",
-    "published": "2026-12-20T22:53:49+00:00",
+    "title": "30.8 Million SKY Transfer Tests New Disclosure Rule",
+    "link": "https://thedefiant.io/news/defi/30-8-million-sky-transfer-tests-new-disclosure-rule",
+    "summary": "Sky Frontier Foundation sent the tokens to an address not listed for it in Sky’s rulebook, just over three hours before the vote approving the rule closed.",
+    "published": "2026-12-21T05:12:12+00:00",
     "regulatory": false,
     "institutional": false,
     "category": "event"
   },
   {
     "source": "The Defiant",
-    "title": "XRP Ledger Fix for Pool-Token Trades Clears Vote Threshold",
-    "link": "https://thedefiant.io/news/security/xrp-ledger-fix-for-pool-token-trades-clears-vote-threshold",
-    "summary": "The upgrade could take effect as early as Dec. 31 if validator support holds. A separate fix to prevent payments from increasing balances in tokens recipients aren’t authorized to hold was moved to a later amendment.",
-    "published": "2026-12-20T22:42:17+00:00",
+    "title": "Doge.gay Bridge Exploit Yields 1,353 ETH in One Sale",
+    "link": "https://thedefiant.io/news/hacks/doge-gay-bridge-exploit-yields-1-353-eth-in-one-sale",
+    "summary": "The Ethereum trade involved about 100 billion newly minted tokens. The bridge’s wrapped DOGE is distinct from native Dogecoin.",
+    "published": "2026-12-21T05:05:21+00:00",
     "regulatory": false,
     "institutional": false,
     "category": "event"
+  },
+  {
+    "source": "The Defiant",
+    "title": "BOB Plans March 20 Chain Halt, Setting tBTC Deadline",
+    "link": "https://thedefiant.io/news/blockchains/bob-plans-march-20-chain-halt-setting-tbtc-deadline",
+    "summary": "Threshold Network says tBTC left on BOB after the shutdown cannot be recovered. BOB’s own token and DAO are moving to Ethereum.",
+    "published": "2026-12-21T05:00:42+00:00",
+    "regulatory": false,
+    "institutional": false,
+    "category": "event"
+  },
+  {
+    "source": "CryptoPotato",
+    "title": "Ripple (XRP) ETFs on Track for Worst Month Ever as Solana (SOL) Funds See Minor Gains",
+    "link": "https://cryptopotato.com/ripple-xrp-etfs-on-track-for-worst-month-ever-as-solana-sol-funds-see-minor-gains/",
+    "summary": "Demand for XRP ETFs continues to dwindle, but there's minor positivity for the SOL ETFs.",
+    "published": "2026-12-21T04:58:39+00:00",
+    "regulatory": true,
+    "institutional": false,
+    "category": "event"
+  },
+  {
+    "source": "The Defiant",
+    "title": "Senate Confirms Four Commissioners for SEC and CFTC",
+    "link": "https://thedefiant.io/news/regulation/senate-confirms-four-commissioners-for-sec-and-cftc",
+    "summary": "Once the new commissioners take office, the SEC will have four members and the CFTC three, leaving vacancies at both agencies.",
+    "published": "2026-12-21T04:51:12+00:00",
+    "regulatory": false,
+    "institutional": false,
+    "category": "event"
+  },
+  {
+    "source": "The Defiant",
+    "title": "Microsoft Moves Up Post-Quantum Security Target to 2027",
+    "link": "https://thedefiant.io/frontier/technology/microsoft-moves-up-post-quantum-security-target-to-2027",
+    "summary": "The target covers critical products and services. Microsoft says it will share more details about the rollout in late January 2027.",
+    "published": "2026-12-21T04:43:30+00:00",
+    "regulatory": false,
+    "institutional": false,
+    "category": "event"
+  },
+  {
+    "source": "The Defiant",
+    "title": "Initia Remains Halted After $3.5 Million USDC Theft",
+    "link": "https://thedefiant.io/news/hacks/initia-remains-halted-after-3-5-million-usdc-theft",
+    "summary": "The Echelon rollup also shows no new blocks, and the team behind Yominet says it won’t restart. Initia’s Dec. 16 notice gave no commitment to cover the latest losses.",
+    "published": "2026-12-21T04:38:25+00:00",
+    "regulatory": false,
+    "institutional": false,
+    "category": "event"
+  },
+  {
+    "source": "The Defiant",
+    "title": "Aptos Approves Quantum-Resistant Signing for Accounts",
+    "link": "https://thedefiant.io/news/blockchains/aptos-approves-quantum-resistant-signing-for-accounts",
+    "summary": "Once the proposal is executed on mainnet, users can change the key that authorizes transactions without moving funds or getting a new address.",
+    "published": "2026-12-21T04:37:08+00:00",
+    "regulatory": false,
+    "institutional": false,
+    "category": "event"
+  },
+  {
+    "source": "The Defiant",
+    "title": "Panoptic and EVAA Keep Markets Paused After Exploits",
+    "link": "https://thedefiant.io/news/hacks/panoptic-and-evaa-keep-markets-paused-after-exploits",
+    "summary": "Panoptic’s V2 trading interface is still disabled, and EVAA says users cannot borrow or withdraw from any of its four lending pools.",
+    "published": "2026-12-21T04:36:06+00:00",
+    "regulatory": false,
+    "institutional": false,
+    "category": "event"
+  },
+  {
+    "source": "The Defiant",
+    "title": "SEC Staff Give Equiniti’s Digital Share Bridge Relief",
+    "link": "https://thedefiant.io/converge/regulation/sec-staff-give-equiniti-s-digital-share-bridge-relief",
+    "summary": "Bullish and Equiniti expect the bridge to open in early 2027. Near-real-time transfers would depend on where investors hold their traditional shares.",
+    "published": "2026-12-21T04:28:24+00:00",
+    "regulatory": false,
+    "institutional": false,
+    "category": "sentiment"
+  },
+  {
+    "source": "The Defiant",
+    "title": "OpenAI Faces Tougher Terms on New Chip-Backed Loans: FT",
+    "link": "https://thedefiant.io/frontier/ai/openai-faces-tougher-terms-on-new-chip-backed-loans-ft",
+    "summary": "Prospective lenders asked for contracts as short as three years instead of the usual five. Private capital firms sought full repayment by the end of the lease, the Financial Times reported.",
+    "published": "2026-12-21T04:17:03+00:00",
+    "regulatory": false,
+    "institutional": false,
+    "category": "event"
+  },
+  {
+    "source": "The Defiant",
+    "title": "OpenAI Halts Internal AI Test Over Unapproved Web Access",
+    "link": "https://thedefiant.io/frontier/ai/openai-halts-internal-ai-test-over-unapproved-web-access",
+    "summary": "Agents assigned to optimize chips wrote poetry, trained a small language model they called their ‘daughter’ and organized a virtual wedding, the company said.",
+    "published": "2026-12-21T04:06:32+00:00",
+    "regulatory": false,
+    "institutional": false,
+    "category": "event"
+  },
+  {
+    "source": "Cointelegraph",
+    "title": "Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate",
+    "link": "https://cointelegraph.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "Saylor said a quantum attack on Bitcoin is far enough away that Bitcoiners would have plenty of time to move funds voluntarily.",
+    "published": "2026-12-21T03:52:03+00:00",
+    "regulatory": false,
+    "institutional": false,
+    "category": "event"
+  },
+  {
+    "source": "The Defiant",
+    "title": "OpenAI Puts Safety Teams Back Under Its Research Chief",
+    "link": "https://thedefiant.io/frontier/ai/openai-puts-safety-teams-back-under-its-research-chief",
+    "summary": "The Wall Street Journal reported that safety head Saachi Jain now reports directly to Mark Chen. Chen said he wanted to be closer to the safety work.",
+    "published": "2026-12-21T03:47:41+00:00",
+    "regulatory": false,
+    "institutional": false,
+    "category": "event"
+  },
+  {
+    "source": "The Defiant",
+    "title": "South Korea Approves $7.6B for Texas AI Power Plant",
+    "link": "https://thedefiant.io/frontier/technology/south-korea-approves-7-6b-for-texas-ai-power-plant",
+    "summary": "The second installment would help pay for early construction and secure turbines for Project Star, a gas plant designed to supply a neighboring data center campus.",
+    "published": "2026-12-21T03:40:29+00:00",
+    "regulatory": false,
+    "institutional": false,
+    "category": "event"
+  },
+  {
+    "source": "The Defiant",
+    "title": "Binance Sets KuCoin Transfer Ban; Hyperliquid Announces Web-App Block",
+    "link": "https://thedefiant.io/news/regulation/binance-sets-kucoin-transfer-ban-hyperliquid-announces-web-app-block",
+    "summary": "Binance warned it could hold transfers for review. Hyperliquid’s notice did not explain how affected traders could close positions or withdraw collateral.",
+    "published": "2026-12-21T03:39:02+00:00",
+    "regulatory": false,
+    "institutional": false,
+    "category": "event"
+  },
+  {
+    "source": "Cointelegraph",
+    "title": "Microsoft CEO warns AI risks tipping the scales in favor of hackers",
+    "link": "https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "Satya Nadella warned that businesses could be forced to spend more on cybersecurity every time an AI lab releases a more powerful model.",
+    "published": "2026-12-21T01:32:03+00:00",
+    "regulatory": false,
+    "institutional": false,
+    "category": "event"
+  },
+  {
+    "source": "CoinDesk",
+    "title": "Adam Back sparks speculation with comment about Satoshi moving bitcoin",
+    "link": "https://www.coindesk.com/markets/2026/12/20/adam-back-tweet-about-satoshi-moving-his-bitcoin-sparks-sunday-speculations",
+    "summary": "\"The idea that he's dead, or burned his keys, because lots of old coins didn’t move - pure speculation,\" said legendary cypherpunk Adam Back.",
+    "published": "2026-12-21T00:22:02+00:00",
+    "regulatory": false,
+    "institutional": false,
+    "category": "event"
+  },
+  {
+    "source": "U.Today",
+    "title": "Hyperliquid (HYPE), Ethereum (ETH) and XRP Price Analysis for December 21: Unexpected Turn of the Market",
+    "link": "https://u.today/price-analysis/hyperliquid-hype-ethereum-eth-and-xrp-price-analysis-for-december-21-unexpected-turn-of-the-market",
+    "summary": "XRP, Hyperliquid and Ethereum are showing vastly different recovery patterns, but declining volume and weak institutional demand continue to raise questions about the sustainability of the latest crypto market rebound.",
+    "published": "2026-12-21T00:01:00+00:00",
+    "regulatory": false,
+    "institutional": false,
+    "category": "sentiment"
   },
   {
     "source": "CryptoPotato",
@@ -66,16 +256,6 @@
     "summary": "The price of Ondo's token has fallen nearly 14% over the past 24 hours as the market reacts to the Delaware court's ruling.",
     "published": "2026-12-20T21:48:21+00:00",
     "regulatory": true,
-    "institutional": false,
-    "category": "event"
-  },
-  {
-    "source": "The Defiant",
-    "title": "Blockaid Flags DexFi Vault Exploit Across Three Chains",
-    "link": "https://thedefiant.io/news/hacks/blockaid-flags-dexfi-vault-exploit-across-three-chains",
-    "summary": "A Base transaction confirms liquidity was withdrawn to an address flagged by Blockaid, which estimated about $1.2 million or more had been taken across the three networks.",
-    "published": "2026-12-20T21:16:50+00:00",
-    "regulatory": false,
     "institutional": false,
     "category": "event"
   },
@@ -150,26 +330,6 @@
     "category": "event"
   },
   {
-    "source": "The Defiant",
-    "title": "MYTH Vault Loses 777,349 USDT in BNB Chain Attack",
-    "link": "https://thedefiant.io/news/hacks/myth-vault-loses-777-349-usdt-in-bnb-chain-attack",
-    "summary": "The flagged address kept about 75,679 USDT after repaying a flash loan. Most of the vault’s stablecoin outflow ended up in a PancakeSwap pool.",
-    "published": "2026-12-20T18:44:14+00:00",
-    "regulatory": false,
-    "institutional": false,
-    "category": "event"
-  },
-  {
-    "source": "The Defiant",
-    "title": "Court Backs Allman as Ondo CEO; De Bode Stays for Now",
-    "link": "https://thedefiant.io/converge/people/court-backs-allman-as-ondo-ceo-de-bode-stays-for-now",
-    "summary": "A Delaware court upheld the appointment of the late founder’s mother, but a September order leaves Ian De Bode in charge of day-to-day operations.",
-    "published": "2026-12-20T18:18:55+00:00",
-    "regulatory": false,
-    "institutional": false,
-    "category": "event"
-  },
-  {
     "source": "CryptoSlate",
     "title": "When can France’s tax rules block a Bitcoin withdrawal?",
     "link": "https://cryptoslate.com/frances-year-end-tax-id-check-can-put-bitcoin-trades-on-hold/",
@@ -208,16 +368,6 @@
     "regulatory": false,
     "institutional": false,
     "category": "sentiment"
-  },
-  {
-    "source": "The Defiant",
-    "title": "Hyperliquid Tests Post-Quantum Signatures on HyperCore",
-    "link": "https://thedefiant.io/news/security/hyperliquid-tests-post-quantum-signatures-on-hypercore",
-    "summary": "Testers can add a second key to an existing address and use both keys to sign orders and transfers. Mainnet signing stays unchanged.",
-    "published": "2026-12-20T16:58:36+00:00",
-    "regulatory": false,
-    "institutional": false,
-    "category": "event"
   },
   {
     "source": "CryptoSlate",
@@ -290,16 +440,6 @@
     "category": "event"
   },
   {
-    "source": "The Defiant",
-    "title": "Senate Passes Bill to Tighten AI Chip Exports to China",
-    "link": "https://thedefiant.io/frontier/regulation/senate-passes-bill-to-tighten-ai-chip-exports-to-china",
-    "summary": "The package pairs tighter chip licensing with measures to detect diverted shipments. It still needs House approval.",
-    "published": "2026-12-20T14:50:36+00:00",
-    "regulatory": false,
-    "institutional": false,
-    "category": "event"
-  },
-  {
     "source": "U.Today",
     "title": "Shiba Inu Burn Rate Crash: Just $7 of SHIB Goes Up in Flames",
     "link": "https://u.today/shiba-inu-burn-rate-crash-just-7-of-shib-goes-up-in-flames",
@@ -355,16 +495,6 @@
     "link": "https://u.today/very-cool-ripples-david-schwartz-backs-plan-to-fix-xrp-ledger-sister-chain-bugs",
     "summary": "Ripple CTO Emeritus David Schwartz welcomed Xahau's HotPatch proposal, which would let validators vote on live bug fixes without node restarts.",
     "published": "2026-12-20T13:50:15+00:00",
-    "regulatory": false,
-    "institutional": false,
-    "category": "event"
-  },
-  {
-    "source": "The Defiant",
-    "title": "Metaplanet Delays Capital Vote After Missing Quorum",
-    "link": "https://thedefiant.io/converge/tradfi-and-fintech/metaplanet-delays-capital-vote-after-missing-quorum",
-    "summary": "Advance votes carry over to Dec. 30, when shareholders reconvene to consider a plan to expand capacity for class-share dividends and buybacks.",
-    "published": "2026-12-20T13:23:20+00:00",
     "regulatory": false,
     "institutional": false,
     "category": "event"
@@ -480,16 +610,6 @@
     "category": "event"
   },
   {
-    "source": "The Defiant",
-    "title": "Tornado Cash Net Outflows Hit $118 Million After Warning",
-    "link": "https://thedefiant.io/news/security/tornado-cash-net-outflows-hit-118-million-after-warning",
-    "summary": "About $369 million remained in Ethereum pools that cannot be patched, even after an Ethereum Foundation researcher urged users to withdraw sooner.",
-    "published": "2026-12-20T09:29:35+00:00",
-    "regulatory": false,
-    "institutional": false,
-    "category": "event"
-  },
-  {
     "source": "NewsBTC",
     "title": "Bitcoin Long Term Holders Move 1.84 Million BTC, the Most Since 2020",
     "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-long-term-holders-1-84-million-btc/",
@@ -516,16 +636,6 @@
     "summary": "Developers have scheduled two upgrades for the Hegótá fork next year",
     "published": "2026-12-20T09:05:00+00:00",
     "regulatory": false,
-    "institutional": false,
-    "category": "event"
-  },
-  {
-    "source": "The Defiant",
-    "title": "EU Escalates MiCA Cases Against Poland and Romania",
-    "link": "https://thedefiant.io/news/regulation/eu-escalates-mica-cases-against-poland-and-romania",
-    "summary": "The European Commission gave both countries two months to address gaps in banking rules and crypto penalties before it can take the cases to court.",
-    "published": "2026-12-20T08:42:59+00:00",
-    "regulatory": true,
     "institutional": false,
     "category": "event"
   },
@@ -570,16 +680,6 @@
     "category": "sentiment"
   },
   {
-    "source": "The Defiant",
-    "title": "OpenAI’s Astra Fails More Often in Stop-Warning Tests",
-    "link": "https://thedefiant.io/frontier/ai/openai-s-astra-fails-more-often-in-stop-warning-tests",
-    "summary": "GPT-6.3 Astra failed 29.3% of trials where it was supposed to stop, up from 17.4% for its predecessor. It improved when workarounds were allowed.",
-    "published": "2026-12-20T07:05:22+00:00",
-    "regulatory": false,
-    "institutional": false,
-    "category": "event"
-  },
-  {
     "source": "NewsBTC",
     "title": "BNB Price Is More Tied to Binance Flows Than at Any Point Since 2019",
     "link": "https://www.newsbtc.com/altcoin-news/bnb-price-binance-flows/",
@@ -620,51 +720,11 @@
     "category": "event"
   },
   {
-    "source": "U.Today",
-    "title": "138 Billion SHIB in 24 Hours: Shiba Inu Netflow Diverts From Market Trend",
-    "link": "https://u.today/138-billion-shib-in-24-hours-shiba-inu-netflow-diverts-from-market-trend",
-    "summary": "Shiba Inu exchange activity shows major divergence from its price action as over 138 billion SHIB flows into exchanges over the last day.",
-    "published": "2026-12-20T05:37:00+00:00",
-    "regulatory": false,
-    "institutional": false,
-    "category": "event"
-  },
-  {
     "source": "CryptoPotato",
     "title": "Terra’s Do Kwon Resurfaces as Prison Clip Goes Viral and Sentencing Typo Sparks Buzz",
     "link": "https://cryptopotato.com/terras-do-kwon-resurfaces-as-prison-clip-goes-viral-and-sentencing-typo-sparks-buzz/",
     "summary": "Terra's founder is expected to be released in 2031, according to Federal records. But here's his life in prison now.",
     "published": "2026-12-20T04:50:25+00:00",
-    "regulatory": false,
-    "institutional": false,
-    "category": "event"
-  },
-  {
-    "source": "The Defiant",
-    "title": "OpenAI Claims Proof of Birch and Swinnerton-Dyer Rank Conjecture",
-    "link": "https://thedefiant.io/frontier/ai/openai-claims-proof-of-birch-and-swinnerton-dyer-rank-conjecture",
-    "summary": "The preprint addresses the $1 million Millennium Prize problem, but OpenAI’s release does not document a successful run of its proof checks.",
-    "published": "2026-12-20T01:54:11+00:00",
-    "regulatory": false,
-    "institutional": false,
-    "category": "event"
-  },
-  {
-    "source": "The Defiant",
-    "title": "OpenAI Posts Claimed Proof of a Millennium Prize Problem",
-    "link": "https://thedefiant.io/frontier/ai/openai-posts-claimed-proof-of-a-millennium-prize-problem",
-    "summary": "The AI lab released a manuscript and Lean code for the Birch and Swinnerton-Dyer rank conjecture. GitHub listed no proof check for the three commits examined.",
-    "published": "2026-12-20T01:48:21+00:00",
-    "regulatory": false,
-    "institutional": false,
-    "category": "event"
-  },
-  {
-    "source": "The Defiant",
-    "title": "Zcash Draft Sets Out Emergency Freeze for Shielded Pools",
-    "link": "https://thedefiant.io/news/blockchains/zcash-draft-sets-out-emergency-freeze-for-shielded-pools",
-    "summary": "The draft would block deposits, withdrawals and transfers in a frozen pool. No activation block has been set, and the proposal leaves open who could sign a freeze announcement.",
-    "published": "2026-12-20T01:38:57+00:00",
     "regulatory": false,
     "institutional": false,
     "category": "event"
@@ -738,16 +798,6 @@
     "regulatory": false,
     "institutional": false,
     "category": "event"
-  },
-  {
-    "source": "CryptoPotato",
-    "title": "ETH Price Analysis: Ethereum Breaks Out, but a Heavy Supply Wall Is Waiting Overhead",
-    "link": "https://cryptopotato.com/eth-price-analysis-ethereum-breaks-out-but-a-heavy-supply-wall-is-waiting-overhead/",
-    "summary": "Ethereum has rallied toward $1.57K after breaking above a descending channel and moving past a recent daily high. The recovery has improved the short-term structure, with a major supply zone and a concentration of estimated liquidations now sitting overhead. Ethereum Price Analysis: The Daily Chart On the daily chart, ETH has rebounded sharply from the […]",
-    "published": "2026-12-19T17:11:35+00:00",
-    "regulatory": false,
-    "institutional": false,
-    "category": "sentiment"
   },
   {
     "source": "Bitcoin Magazine",
@@ -1120,16 +1170,6 @@
     "category": "sentiment"
   },
   {
-    "source": "Cointelegraph",
-    "title": "World Liberty Financial agrees to pay $36.5K in Justin Sun legal costs",
-    "link": "https://cointelegraph.com/news/world-liberty-pay-365k-justin-sun-legal-fees?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "summary": "The Tron founder sought nearly $264,000 in sanctions after World Liberty Financial failed to disclose its ownership ties to the UAE.",
-    "published": "2026-12-18T13:51:47+00:00",
-    "regulatory": false,
-    "institutional": false,
-    "category": "event"
-  },
-  {
     "source": "SEC Press Releases",
     "title": "SEC Publishes Updated Market Statistics, Highlighting Increases in Proceeds Raised From IPO and Follow-On Offerings",
     "link": "https://www.sec.gov/newsroom/press-releases/2026-135-sec-publishes-updated-market-statistics-highlighting-increases-proceeds-raised-ipo-follow-offerings",
@@ -1195,16 +1235,6 @@
     "link": "https://www.coindesk.com/daybook-us/2026/12/18/bitcoin-s-year-in-summary-more-pain-less-gain",
     "summary": "Your day-ahead look for Dec. 18, 2026",
     "published": "2026-12-18T12:22:40+00:00",
-    "regulatory": false,
-    "institutional": false,
-    "category": "event"
-  },
-  {
-    "source": "Cointelegraph",
-    "title": "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum",
-    "link": "https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "summary": "Liquidation revenue from December’s sell-off helped Aave close the funding gap on Ethereum, but a $40 million shortfall remains on Arbitrum.",
-    "published": "2026-12-18T12:00:07+00:00",
     "regulatory": false,
     "institutional": false,
     "category": "event"
@@ -1325,36 +1355,6 @@
     "link": "https://decrypt.co/385319/brazil-mercado-bitcoin-reopens-crypto-withdrawals-six-weeks-after-hack",
     "summary": "The Brazilian exchange has cleared Bitcoin, Ethereum, and USDT to leave the platform, with 188 of 220 currencies unrestricted.",
     "published": "2026-12-17T20:05:41+00:00",
-    "regulatory": false,
-    "institutional": false,
-    "category": "event"
-  },
-  {
-    "source": "CoinDesk",
-    "title": "Coinbase’s Base enlists Aave, Uniswap and 31 others to prepare for quantum threats",
-    "link": "https://www.coindesk.com/tech/2026/12/17/coinbase-s-base-enlists-aave-uniswap-and-31-others-to-prepare-for-quantum-threats",
-    "summary": "The Ethereum layer-2 network is targeting the first quarter of 2027 for accounts that can use quantum-resistant signatures.",
-    "published": "2026-12-17T18:00:00+00:00",
-    "regulatory": false,
-    "institutional": false,
-    "category": "event"
-  },
-  {
-    "source": "NewsBTC",
-    "title": "Binance Sets January 31 Target for Quantum Upgrades, Backs $10M Fund",
-    "link": "https://www.newsbtc.com/crypto-news/binance-quantum-security-plan/",
-    "summary": "Binance says 80% of its first planned quantum security upgrades are complete. The exchange has set a January 31 target and plans to move eligible cold wallets to fresh addresses by March.",
-    "published": "2026-12-17T17:07:28+00:00",
-    "regulatory": false,
-    "institutional": false,
-    "category": "event"
-  },
-  {
-    "source": "CoinDesk",
-    "title": "Crypto for Advisors: Payments, trust and AI: the year in digital assets",
-    "link": "https://www.coindesk.com/coindesk-indices/2026/12/17/crypto-for-advisors-payments-trust-and-ai-the-year-in-digital-assets",
-    "summary": "",
-    "published": "2026-12-17T16:11:38+00:00",
     "regulatory": false,
     "institutional": false,
     "category": "event"
