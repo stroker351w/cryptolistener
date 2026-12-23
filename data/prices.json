@@ -1,74 +1,74 @@
 {
-  "fetched_at": "2026-12-23T00:23:57.287204+00:00",
+  "fetched_at": "2026-12-23T07:08:44.531284+00:00",
   "coins": [
     {
       "symbol": "BTC",
       "name": "Bitcoin",
-      "price": 47720,
-      "change_24h": 6.13032,
+      "price": 47291,
+      "change_24h": 5.662,
       "market_cap_rank": 1
     },
     {
       "symbol": "ETH",
       "name": "Ethereum",
-      "price": 1537.56,
-      "change_24h": 3.68549,
+      "price": 1524.62,
+      "change_24h": 5.17631,
       "market_cap_rank": 2
     },
     {
       "symbol": "BNB",
       "name": "BNB",
-      "price": 458.91,
-      "change_24h": 4.06017,
+      "price": 450.44,
+      "change_24h": 3.16311,
       "market_cap_rank": 3
     },
     {
       "symbol": "XRP",
       "name": "XRP",
-      "price": 0.77538,
-      "change_24h": 2.92613,
+      "price": 0.766352,
+      "change_24h": 3.88915,
       "market_cap_rank": 4
     },
     {
       "symbol": "SOL",
       "name": "Solana",
-      "price": 60.07,
-      "change_24h": 3.55066,
+      "price": 58.64,
+      "change_24h": 3.63763,
       "market_cap_rank": 5
     },
     {
       "symbol": "TRX",
       "name": "TRON",
-      "price": 0.283347,
-      "change_24h": 2.22004,
+      "price": 0.284567,
+      "change_24h": 2.58273,
       "market_cap_rank": 6
     },
     {
       "symbol": "HYPE",
       "name": "Hyperliquid",
-      "price": 67.61,
-      "change_24h": 4.22466,
+      "price": 66.55,
+      "change_24h": 4.85208,
       "market_cap_rank": 7
     },
     {
       "symbol": "ZEC",
       "name": "Zcash",
-      "price": 760.81,
-      "change_24h": 24.33825,
+      "price": 714.14,
+      "change_24h": 18.80119,
       "market_cap_rank": 8
     },
     {
       "symbol": "LEO",
       "name": "LEO Token",
-      "price": 9.0,
-      "change_24h": 1.51258,
+      "price": 8.96,
+      "change_24h": -2.16175,
       "market_cap_rank": 9
     },
     {
       "symbol": "DOGE",
       "name": "Dogecoin",
-      "price": 0.050724,
-      "change_24h": 6.52524,
+      "price": 0.04922763,
+      "change_24h": 5.17766,
       "market_cap_rank": 10
     }
   ]
