@@ -1,5 +1,195 @@
 [
   {
+    "source": "The Defiant",
+    "title": "Evernode Plans Shutdown and Relaunch After Hack",
+    "link": "https://thedefiant.io/news/hacks/evernode-plans-shutdown-and-relaunch-after-hack",
+    "summary": "The hosting network warned against buying EVR and said it would base a replacement token on balances from before the attack.",
+    "published": "2026-12-24T01:46:00+00:00",
+    "regulatory": false,
+    "institutional": false,
+    "category": "event"
+  },
+  {
+    "source": "Cointelegraph",
+    "title": "Evernode to shut down and relaunch after hack, warns against buying EVR",
+    "link": "https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "Evernode said its smart contracts lack an emergency pause function, forcing them to have to shut the network down.",
+    "published": "2026-12-24T01:28:26+00:00",
+    "regulatory": false,
+    "institutional": false,
+    "category": "event"
+  },
+  {
+    "source": "The Defiant",
+    "title": "Drift Hack Suit Tests Circle’s Duty to Freeze USDC",
+    "link": "https://thedefiant.io/news/regulation/drift-hack-suit-tests-circle-s-duty-to-freeze-usdc",
+    "summary": "A federal judge kept both claims alive and asked Massachusetts’ highest court when a crypto firm may owe a duty of care to people who aren’t its customers.",
+    "published": "2026-12-24T01:14:35+00:00",
+    "regulatory": true,
+    "institutional": false,
+    "category": "event"
+  },
+  {
+    "source": "CryptoSlate",
+    "title": "Drift hack lawsuit tests whether Circle had a legal duty to freeze stolen funds",
+    "link": "https://cryptoslate.com/drift-hack-lawsuit-tests-whether-circle-had-a-legal-duty-to-freeze-stolen-funds/",
+    "summary": "A federal judge kept Drift users’ suit alive and asked Massachusetts’ highest court when crypto firms may owe a duty to third parties. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+    "published": "2026-12-24T01:00:50+00:00",
+    "regulatory": true,
+    "institutional": false,
+    "category": "event"
+  },
+  {
+    "source": "The Defiant",
+    "title": "OpenAI Adds a Sound Model to ChatGPT and Codex",
+    "link": "https://thedefiant.io/frontier/ai/openai-adds-a-sound-model-to-chatgpt-and-codex",
+    "summary": "Paid users can generate layered audio from text. OpenAI says it screens both the request and the finished clip for policy violations.",
+    "published": "2026-12-24T00:25:54+00:00",
+    "regulatory": false,
+    "institutional": false,
+    "category": "event"
+  },
+  {
+    "source": "Cointelegraph",
+    "title": "5 unsettling ways AI could change privacy forever",
+    "link": "https://cointelegraph.com/magazine/5-unsettling-ai-privacy-never-be-the-same?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "Remember when privacy on the internet was using an alias and slapping a sticker on your laptop camera? Those days might be over.",
+    "published": "2026-12-24T00:20:48+00:00",
+    "regulatory": false,
+    "institutional": false,
+    "category": "event"
+  },
+  {
+    "source": "U.Today",
+    "title": "Did Four-Year Bitcoin (BTC) Cycle Finally Die in 2026? Not Really",
+    "link": "https://u.today/opinions/did-four-year-bitcoin-btc-cycle-finally-die-in-2026-not-really",
+    "summary": "Despite claims from analysts and institutional voices that Bitcoin's four-year cycle has ended, the 2026 drawdown suggests the pattern is evolving in volatility rather than disappearing.",
+    "published": "2026-12-24T00:01:00+00:00",
+    "regulatory": false,
+    "institutional": false,
+    "category": "event"
+  },
+  {
+    "source": "The Defiant",
+    "title": "Zcash Opens Polls on Proposed Sapling Freeze for Jan. 12",
+    "link": "https://thedefiant.io/news/blockchains/zcash-opens-polls-on-proposed-sapling-freeze-for-jan-12",
+    "summary": "The polls are nonbinding, and miners would have to enforce the pause. Sapling still holds about 245,240 ZEC, and some older wallet keys may not qualify for the planned recovery.",
+    "published": "2026-12-23T23:51:45+00:00",
+    "regulatory": false,
+    "institutional": false,
+    "category": "event"
+  },
+  {
+    "source": "The Defiant",
+    "title": "Tesla Delivers Its First Cybercab to a Private Buyer",
+    "link": "https://thedefiant.io/frontier/technology/tesla-delivers-its-first-cybercab-to-a-private-buyer",
+    "summary": "Tesla says the car drove itself to the Austin buyer. Owners need an active subscription to use it, and federal regulators are still reviewing how Tesla certified the vehicle.",
+    "published": "2026-12-23T23:49:29+00:00",
+    "regulatory": false,
+    "institutional": false,
+    "category": "event"
+  },
+  {
+    "source": "CryptoSlate",
+    "title": "US sues California to keep Kalshi’s sports prediction markets open",
+    "link": "https://cryptoslate.com/us-sues-california-to-keep-kalshis-sports-prediction-markets-open/",
+    "summary": "The CFTC wants to block state enforcement against regulated exchanges and their partners as California seeks a statewide sports-trading halt. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+    "published": "2026-12-23T23:40:19+00:00",
+    "regulatory": true,
+    "institutional": false,
+    "category": "event"
+  },
+  {
+    "source": "The Block",
+    "title": "From CZ to Crypto Mom: 10 standout interviews from The Block in 2026",
+    "link": "https://www.theblock.co/news/business/2026-12-23-cz-to-crypto-mom-10-standout-interviews-from-the-block-2026-456017",
+    "summary": "From post-quantum security and crypto regulation to prediction markets, institutional adoption and Bitcoin's future, here are 10 standout interviews from the past year.",
+    "published": "2026-12-23T23:31:02+00:00",
+    "regulatory": false,
+    "institutional": true,
+    "category": "event"
+  },
+  {
+    "source": "Bitcoin Magazine",
+    "title": "Allen Helm: Bitcoin Treasury Company 2027 Outlook | MSTR, ASST, MTPLF",
+    "link": "https://bitcoinmagazine.com/videos/allen-helm-bitcoin-treasury-company-2027-outlook-mstr-asst-mtplf",
+    "summary": "▶ Bitcoin Magazine Allen Helm: Bitcoin Treasury Company 2027 Outlook | MSTR, ASST, MTPLF Bitcoin for Corporations director of business development Allen Helm shares his 2027 outlook for Bitcoin treasury companies like Strategy, Strive and Metaplanet. This post Allen Helm: Bitcoin Treasury Company 2027 Outlook | MSTR, ASST, MTPLF first appeared on Bitcoin Magazine and is written by Patrick Green .",
+    "published": "2026-12-23T23:15:20+00:00",
+    "regulatory": false,
+    "institutional": false,
+    "category": "sentiment"
+  },
+  {
+    "source": "The Defiant",
+    "title": "Missouri Declares Cyber Emergency to Protect State Systems",
+    "link": "https://thedefiant.io/frontier/ai/missouri-declares-cyber-emergency-to-protect-state-systems",
+    "summary": "Missouri says it blocked an attempt to access its unemployment portal. Kansas and Maryland issued separate emergency orders after disruptions to their benefits systems.",
+    "published": "2026-12-23T23:01:28+00:00",
+    "regulatory": false,
+    "institutional": false,
+    "category": "event"
+  },
+  {
+    "source": "CryptoPotato",
+    "title": "Uniswap Clocked $690 Billion in Trading Volume in 2026, Outpacing Its DEX Rivals Combined",
+    "link": "https://cryptopotato.com/uniswap-clocked-690-billion-in-trading-volume-in-2026-outpacing-its-dex-rivals-combined/",
+    "summary": "Decentralized exchanges gained ground against centralized platforms in 2026, as Uniswap captured 31% of DEX trading volume across major networks.",
+    "published": "2026-12-23T22:36:15+00:00",
+    "regulatory": false,
+    "institutional": false,
+    "category": "event"
+  },
+  {
+    "source": "CryptoSlate",
+    "title": "US power grid faces a 16,300 MW capacity shortfall as data center demand grows",
+    "link": "https://cryptoslate.com/us-power-grid-faces-a-16300-mw-capacity-shortfall-as-data-center-demand-grows/",
+    "summary": "Fewer commitments outweighed a higher clearing price as data-center demand pushed up PJM’s reliability requirement for 2029–30. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+    "published": "2026-12-23T22:30:03+00:00",
+    "regulatory": false,
+    "institutional": false,
+    "category": "event"
+  },
+  {
+    "source": "The Defiant",
+    "title": "Sui Group Gets Nasdaq Warning Over $1 Minimum Bid",
+    "link": "https://thedefiant.io/converge/tradfi-and-fintech/sui-group-gets-nasdaq-warning-over-1-minimum-bid",
+    "summary": "The SUI treasury company says its shares remain listed and it has until June 21, 2027, to regain compliance. A separate move to Delaware converted shares one for one.",
+    "published": "2026-12-23T22:29:01+00:00",
+    "regulatory": false,
+    "institutional": false,
+    "category": "event"
+  },
+  {
+    "source": "Bitcoin Magazine",
+    "title": "Tether’s USDT Launches on the Bitcoin Network | Viktor Ihnatiuk, UTEXO",
+    "link": "https://bitcoinmagazine.com/videos/tethers-usdt-launches-on-the-bitcoin-network-viktor-ihnatiuk-utexo",
+    "summary": "▶ Bitcoin Magazine Tether’s USDT Launches on the Bitcoin Network | Viktor Ihnatiuk, UTEXO UTEXO co-founder Viktor Ihnatiuk joins BMTV on the day of the first mainnet issuance of Tether's USDT on the Bitcoin network. This post Tether’s USDT Launches on the Bitcoin Network | Viktor Ihnatiuk, UTEXO first appeared on Bitcoin Magazine and is written by Patrick Green .",
+    "published": "2026-12-23T22:15:30+00:00",
+    "regulatory": false,
+    "institutional": false,
+    "category": "event"
+  },
+  {
+    "source": "Bitcoin Magazine",
+    "title": "T. Rowe Price’s Blue Macellari: Fed Pivot & Quantum Upgrade Prime Bitcoin for a 2027 Rebound",
+    "link": "https://bitcoinmagazine.com/videos/t-rowe-prices-blue-macellari-fed-pivot-quantum-upgrade-prime-bitcoin-for-a-2027-rebound",
+    "summary": "▶ Bitcoin Magazine T. Rowe Price’s Blue Macellari: Fed Pivot & Quantum Upgrade Prime Bitcoin for a 2027 Rebound T. This post T. Rowe Price’s Blue Macellari: Fed Pivot & Quantum Upgrade Prime Bitcoin for a 2027 Rebound first appeared on Bitcoin Magazine and is written by Patrick Green .",
+    "published": "2026-12-23T21:25:11+00:00",
+    "regulatory": false,
+    "institutional": false,
+    "category": "event"
+  },
+  {
+    "source": "Cointelegraph",
+    "title": "Here’s what happened in crypto today",
+    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+    "published": "2026-12-23T21:19:00+00:00",
+    "regulatory": false,
+    "institutional": false,
+    "category": "event"
+  },
+  {
     "source": "The Block",
     "title": "Crypto inflows to sanctioned entities fell 32% to nearly $60 billion in 2026: TRM Labs",
     "link": "https://www.theblock.co/news/regulation/2026-12-23-crypto-inflows-to-sanctioned-entities-fell-32-to-nearly-60-billion-in-2026-trm-labs-456655",
@@ -470,26 +660,6 @@
     "category": "event"
   },
   {
-    "source": "CryptoSlate",
-    "title": "Bitcoin’s January futures premium was just $71 before borrowing costs",
-    "link": "https://cryptoslate.com/bitcoins-january-futures-premium-was-just-71-before-borrowing-costs/",
-    "summary": "JPMorgan Chase and Bank of America avoided higher surcharges. Bitcoin traders are watching whether dollar borrowing costs rise faster than the futures premium. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-    "published": "2026-12-23T14:50:39+00:00",
-    "regulatory": false,
-    "institutional": false,
-    "category": "sentiment"
-  },
-  {
-    "source": "The Defiant",
-    "title": "OKX’s X Layer Adds Post-Quantum Signature Checks",
-    "link": "https://thedefiant.io/news/blockchains/okx-s-x-layer-adds-post-quantum-signature-checks",
-    "summary": "Smart contracts can now verify two standardized post-quantum signature types, but ordinary transactions still use conventional signatures.",
-    "published": "2026-12-23T14:40:28+00:00",
-    "regulatory": false,
-    "institutional": false,
-    "category": "event"
-  },
-  {
     "source": "U.Today",
     "title": "Ethereum Foundation Launches EthBench to Test Whether AI Models Actually Understand ETH",
     "link": "https://u.today/ethereum-foundation-launches-ethbench-to-test-whether-ai-models-actually-understand-eth",
@@ -550,26 +720,6 @@
     "category": "sentiment"
   },
   {
-    "source": "The Defiant",
-    "title": "US Core Inflation Rises to 3.4% as Monthly Pace Slows",
-    "link": "https://thedefiant.io/news/markets/us-core-inflation-rises-to-3-4-as-monthly-pace-slows",
-    "summary": "Headline inflation eased to 3.8% from a revised 3.9% in October. Kalshi traders favored a quarter-point Fed hike in January.",
-    "published": "2026-12-23T13:44:12+00:00",
-    "regulatory": false,
-    "institutional": false,
-    "category": "event"
-  },
-  {
-    "source": "The Defiant",
-    "title": "ZKsync Era Adds Hash-Based Proof After BN254 Warning",
-    "link": "https://thedefiant.io/news/security/zksync-era-adds-hash-based-proof-after-bn254-warning",
-    "summary": "Matter Labs’ own Prividium chain also adopted Airbender Prime. The new verifier’s external audit and formal verification assessment are still pending.",
-    "published": "2026-12-23T13:43:45+00:00",
-    "regulatory": false,
-    "institutional": false,
-    "category": "event"
-  },
-  {
     "source": "U.Today",
     "title": "SHIB Burners Go Quiet: 0 Shiba Inu Tokens Burned in 24 Hours",
     "link": "https://u.today/shib-burners-go-quiet-0-shiba-inu-tokens-burned-in-24-hours",
@@ -620,16 +770,6 @@
     "category": "sentiment"
   },
   {
-    "source": "The Defiant",
-    "title": "California Proposes $2.5 Million Waymo Fine Over Minors",
-    "link": "https://thedefiant.io/frontier/technology/california-proposes-2-5-million-waymo-fine-over-minors",
-    "summary": "Waymo said it would seek a hearing. State enforcement staff allege 387 violations, mostly tied to trips booked through accounts opened by minors.",
-    "published": "2026-12-23T13:03:48+00:00",
-    "regulatory": false,
-    "institutional": false,
-    "category": "event"
-  },
-  {
     "source": "CoinDesk",
     "title": "Live updates: Bitcoin slips back to $47,000 as inflation data points to more rate hikes",
     "link": "https://www.coindesk.com/tech/2026/12/23/live-updates-bitcoin-trading-near-usd47-000-ahead-of-key-inflation-data",
@@ -645,26 +785,6 @@
     "link": "https://cointelegraph.com/news/uae-investor-exit-world-liberty-stake-us-probes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "summary": "A UAE royal-backed investor donated its 49% stake in World Liberty Financial to a US charitable trust after agreeing to pay $500 million for it in 2025.",
     "published": "2026-12-23T12:54:54+00:00",
-    "regulatory": false,
-    "institutional": false,
-    "category": "event"
-  },
-  {
-    "source": "The Defiant",
-    "title": "SOL Strategies Posts C$102.1M Loss, Discloses Waived Default",
-    "link": "https://thedefiant.io/news/tokens/sol-strategies-posts-c-102-1m-loss-discloses-waived-default",
-    "summary": "The Solana treasury company reported a C$32.7 million working capital shortfall. The waiver deal gives its lender a new option to require early repayment.",
-    "published": "2026-12-23T12:52:15+00:00",
-    "regulatory": false,
-    "institutional": false,
-    "category": "event"
-  },
-  {
-    "source": "CryptoSlate",
-    "title": "Bitcoin has nearly 93,000 pending transactions but miners are seeing little relief",
-    "link": "https://cryptoslate.com/bitcoin-has-nearly-93000-pending-transactions-but-miners-are-seeing-little-relief/",
-    "summary": "Almost all of the virtual space in the Dec. 23 queue sat in buckets labeled 0.2 sat/vB or lower. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-    "published": "2026-12-23T12:50:38+00:00",
     "regulatory": false,
     "institutional": false,
     "category": "event"
@@ -710,26 +830,6 @@
     "category": "event"
   },
   {
-    "source": "CryptoSlate",
-    "title": "Bitcoin short squeeze faded as spot sellers took the lead",
-    "link": "https://cryptoslate.com/bitcoin-short-squeeze-faded-as-spot-sellers-took-the-lead/",
-    "summary": "Bitcoin traded below Tuesday’s close as aggressive sellers led across tracked spot exchanges ahead of U.S. inflation and GDP data. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-    "published": "2026-12-23T12:14:53+00:00",
-    "regulatory": false,
-    "institutional": false,
-    "category": "event"
-  },
-  {
-    "source": "The Defiant",
-    "title": "Aster Opens Vote on Burning ASTER Bought With Protocol Fees",
-    "link": "https://thedefiant.io/news/defi/aster-opens-vote-on-burning-aster-bought-with-protocol-fees",
-    "summary": "The proposal would end fixed weekly staking rewards and offer a four-year option that locks both the stake and its rewards until maturity.",
-    "published": "2026-12-23T12:14:26+00:00",
-    "regulatory": false,
-    "institutional": false,
-    "category": "event"
-  },
-  {
     "source": "CryptoPotato",
     "title": "ETH/BTC Forecast: Why Ethereum Could Outperform Bitcoin After Another Dip",
     "link": "https://cryptopotato.com/eth-btc-forecast-why-ethereum-could-outperform-bitcoin-after-another-dip/",
@@ -765,16 +865,6 @@
     "link": "https://decrypt.co/385626/emirati-royal-gives-away-49-stake-in-trump-backed-world-liberty-financial",
     "summary": "The stake goes to a trust run by a former Democratic senator, a day after ProPublica traced $366 million to Trump-linked wallets.",
     "published": "2026-12-23T11:38:12+00:00",
-    "regulatory": false,
-    "institutional": false,
-    "category": "event"
-  },
-  {
-    "source": "The Defiant",
-    "title": "Cohere Closes Aleph Alpha Deal in Sovereign AI Push",
-    "link": "https://thedefiant.io/frontier/ai/cohere-closes-aleph-alpha-deal-in-sovereign-ai-push",
-    "summary": "The combined company will operate as Cohere and plans to expand options for governments and regulated businesses to run AI on infrastructure they control.",
-    "published": "2026-12-23T11:06:38+00:00",
     "regulatory": false,
     "institutional": false,
     "category": "event"
@@ -880,26 +970,6 @@
     "category": "sentiment"
   },
   {
-    "source": "Bitcoin Magazine",
-    "title": "New Illinois Bitcoin Tax: 324 Merchants Now Accepting Bitcoin",
-    "link": "https://bitcoinmagazine.com/culture/illinois-bitcoin-tax-vagabond",
-    "summary": "Bitcoin Magazine New Illinois Bitcoin Tax: 324 Merchants Now Accepting Bitcoin State aims to collect millions through taxing 0.2% of all Illinois bitcoin transactions in the state, starting in July 2027 This post New Illinois Bitcoin Tax: 324 Merchants Now Accepting Bitcoin first appeared on Bitcoin Magazine and is written by Vagabond .",
-    "published": "2026-12-23T09:32:00+00:00",
-    "regulatory": false,
-    "institutional": false,
-    "category": "event"
-  },
-  {
-    "source": "U.Today",
-    "title": "Shiba Inu’s Shibarium Clears First Gasless SHIB Payment for AI Agents via x402",
-    "link": "https://u.today/shiba-inus-shibarium-clears-first-gasless-shib-payment-for-ai-agents-via-x402",
-    "summary": "Shibarium has settled its first SHIB payment via x402 with zero gas for the payer, letting AI agents pay per request without accounts or API keys.",
-    "published": "2026-12-23T09:16:25+00:00",
-    "regulatory": false,
-    "institutional": false,
-    "category": "event"
-  },
-  {
     "source": "Cointelegraph",
     "title": "China takes another swing at Bitcoin mining, this time targets rig production",
     "link": "https://cointelegraph.com/news/china-hardware-sales-crypto-mining-ban?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -1000,16 +1070,6 @@
     "category": "sentiment"
   },
   {
-    "source": "CryptoPotato",
-    "title": "Anthropic Just Shifted Bitcoin’s Quantum Debate: Here’s How BTC’s Price Reacted",
-    "link": "https://cryptopotato.com/anthropic-just-shifted-bitcoins-quantum-debate-heres-how-btcs-price-reacted/",
-    "summary": "Did Anthropic pour more oil on the already burning quantum fire?",
-    "published": "2026-12-23T05:52:36+00:00",
-    "regulatory": false,
-    "institutional": false,
-    "category": "event"
-  },
-  {
     "source": "CoinDesk",
     "title": "Zcash outperformed bitcoin in crypto's latest bounce. That's only half the story.",
     "link": "https://www.coindesk.com/markets/2026/12/23/zcash-outperformed-bitcoin-in-crypto-s-latest-bounce-that-s-only-half-the-story",
@@ -1040,46 +1100,6 @@
     "category": "event"
   },
   {
-    "source": "Cointelegraph",
-    "title": "US lawmakers urge crypto, banks to go post-quantum in ‘no-fail mission’",
-    "link": "https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "summary": "The bipartisan letter was sent to 48 financial industry organizations, including four crypto groups, amid growing concerns over advances in AI-powered cryptanalysis.",
-    "published": "2026-12-23T00:55:18+00:00",
-    "regulatory": false,
-    "institutional": false,
-    "category": "event"
-  },
-  {
-    "source": "Cointelegraph",
-    "title": "Crypto exchange Paribu to cover losses after hot wallet theft",
-    "link": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "summary": "Paribu confirmed the incident involved unauthorized withdrawals and has pledged to cover all losses.",
-    "published": "2026-12-22T23:02:28+00:00",
-    "regulatory": false,
-    "institutional": false,
-    "category": "event"
-  },
-  {
-    "source": "Bitcoin Magazine",
-    "title": "Matt Crosby’s Bitcoin 2027 Macro Outlook: New All-Time High on the Horizon",
-    "link": "https://bitcoinmagazine.com/videos/matt-crosbys-bitcoin-2027-macro-outlook-new-all-time-high-on-the-horizon",
-    "summary": "▶ Bitcoin Magazine Matt Crosby’s Bitcoin 2027 Macro Outlook: New All-Time High on the Horizon Look Into Bitcoin research director Matt Crosby shares his 2027 macro outlook for Bitcoin, saying six figures and a new all-time high could be on the horizon. This post Matt Crosby’s Bitcoin 2027 Macro Outlook: New All-Time High on the Horizon first appeared on Bitcoin Magazine and is written by Patrick G",
-    "published": "2026-12-22T22:30:34+00:00",
-    "regulatory": false,
-    "institutional": false,
-    "category": "sentiment"
-  },
-  {
-    "source": "Bitcoin Magazine",
-    "title": "Nomad Exploiter Pleads Guilty to Laundering $2.89 Million, Including Wrapped Bitcoin",
-    "link": "https://bitcoinmagazine.com/news/nomad-exploiter-pleads-guilty-laundering",
-    "summary": "Bitcoin Magazine Nomad Exploiter Pleads Guilty to Laundering $2.89 Million, Including Wrapped Bitcoin Gurevich pleaded guilty to three counts of money laundering tied to 103 WBTC and 300 WETH stolen from the Nomad Bridge, and faces sentencing on March 22, 2027. This post Nomad Exploiter Pleads Guilty to Laundering $2.89 Million, Including Wrapped Bitcoin first appeared on Bitcoin Magazine and is w",
-    "published": "2026-12-22T22:30:00+00:00",
-    "regulatory": false,
-    "institutional": false,
-    "category": "event"
-  },
-  {
     "source": "CoinDesk",
     "title": "Bitcoin jumps to $48,000 as Anthropic's Claude has good things to say on cryptography upgrades",
     "link": "https://www.coindesk.com/markets/2026/12/22/bitcoin-jumps-to-usd48-000-as-anthropic-s-claude-has-good-things-to-say-on-cryptography-upgrades",
@@ -1098,16 +1118,6 @@
     "regulatory": false,
     "institutional": false,
     "category": "sentiment"
-  },
-  {
-    "source": "Cointelegraph",
-    "title": "Gemini expands prediction market business as crypto trading slows",
-    "link": "https://cointelegraph.com/news/gemini-expands-prediction-market-business-crypto-trading-slows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "summary": "Gemini’s derivatives clearinghouse will serve its first external exchange in January, replacing a Polymarket-owned clearing provider.",
-    "published": "2026-12-22T20:29:20+00:00",
-    "regulatory": false,
-    "institutional": false,
-    "category": "event"
   },
   {
     "source": "Decrypt",
@@ -1345,16 +1355,6 @@
     "link": "https://www.sec.gov/newsroom/press-releases/2026-137-sec-charges-broad-street-capital-markets-its-ceo-head-trader-srn-advisors-its-co-founders-68-million",
     "summary": "The Securities and Exchange Commission today charged Holmdel, New Jersey-based Broad Street Capital Markets LLC, its founder and CEO Andrew Adderly, as well as registered Huntingdon Valley, Pennsylvania-based investment adviser SRN Advisors LLC and its…",
     "published": "2026-12-21T16:52:41+00:00",
-    "regulatory": false,
-    "institutional": false,
-    "category": "event"
-  },
-  {
-    "source": "The Block",
-    "title": "Hong Kong tells crypto brokers to tighten security or halt withdrawals following string of hacks",
-    "link": "https://www.theblock.co/news/regulation/2026-12-21-hong-kong-crypto-brokers-tighten-security-halt-withdrawals-following-string-hacks-456325",
-    "summary": "Hong Kong is tightening crypto withdrawals safeguards following a series of hacks on crypto brokers.",
-    "published": "2026-12-21T16:30:54+00:00",
     "regulatory": false,
     "institutional": false,
     "category": "event"
