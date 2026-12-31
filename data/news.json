@@ -1,41 +1,331 @@
 [
   {
+    "source": "The Block",
+    "title": "Cambodia detains North Korean man over fraud, money laundering charges linked to $1.2 billion in bitcoin transfers: report",
+    "link": "https://www.theblock.co/news/regulation/2026-12-31-cambodia-detains-north-korean-man-bitcoin-458079",
+    "summary": "The North Korean man allegedly took part in an organized online fraud scheme targeting American and Canadian nationals.",
+    "published": "2026-12-31T09:13:35+00:00",
+    "regulatory": false,
+    "institutional": false,
+    "category": "event"
+  },
+  {
+    "source": "The Defiant",
+    "title": "Broadcom Climbs 15% as Nvidia and Chip ETF Slide",
+    "link": "https://thedefiant.io/frontier/markets/broadcom-climbs-15-as-nvidia-and-chip-etf-slide",
+    "summary": "The split extended to chipmaking equipment: Applied Materials and Lam Research fell about 15% over the same 20 sessions, while ASML’s US-listed shares gained.",
+    "published": "2026-12-31T09:11:34+00:00",
+    "regulatory": false,
+    "institutional": false,
+    "category": "event"
+  },
+  {
+    "source": "The Defiant",
+    "title": "Alibaba’s Qwen Audio 4 Live Alpha Tops Customer-Service Test",
+    "link": "https://thedefiant.io/frontier/ai/alibaba-s-qwen-audio-4-live-alpha-tops-customer-service-test",
+    "summary": "The alpha completed more simulated tasks than Qwen Audio 3.1 Realtime Flash, but cost more in a separate audio test and ranked lower in blind caller preference.",
+    "published": "2026-12-31T08:58:01+00:00",
+    "regulatory": false,
+    "institutional": false,
+    "category": "event"
+  },
+  {
+    "source": "CryptoPotato",
+    "title": "Pi Network Reveals Its Biggest 2026 Milestones: What’s Next for Pioneers in 2027?",
+    "link": "https://cryptopotato.com/pi-network-reveals-its-biggest-2026-milestones-whats-next-for-pioneers-in-2027/",
+    "summary": "Despite the numerous announcements, many of the highly anticipated features are still awaiting their Mainnet debut.",
+    "published": "2026-12-31T08:45:24+00:00",
+    "regulatory": false,
+    "institutional": false,
+    "category": "event"
+  },
+  {
+    "source": "The Defiant",
+    "title": "TRON Sets Jan. 25 Deadline for Mandatory Node Upgrade",
+    "link": "https://thedefiant.io/news/blockchains/tron-sets-jan-25-deadline-for-mandatory-node-upgrade",
+    "summary": "Antisthenes changes how nodes download blocks. Stricter rules for validating signatures in blocks and closing the remaining Bancor pool operations require onchain votes.",
+    "published": "2026-12-31T08:41:56+00:00",
+    "regulatory": false,
+    "institutional": false,
+    "category": "event"
+  },
+  {
+    "source": "Cointelegraph",
+    "title": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026",
+    "link": "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "US spot Bitcoin ETFs are on track for their first year of net outflows since launching in 2024, with investors pulling $7.34 billion so far this year.",
+    "published": "2026-12-31T08:38:29+00:00",
+    "regulatory": true,
+    "institutional": false,
+    "category": "event"
+  },
+  {
+    "source": "U.Today",
+    "title": "XRP Whale Pulls 1.5 Million Tokens From Binance",
+    "link": "https://u.today/xrp-whale-pulls-15-million-tokens-from-binance",
+    "summary": "An unidentified whale has withdrawn 1.5 million XRP from Binance as part of a $40.48 million transfer involving five assets, according to blockchain tracker Lookonchain.",
+    "published": "2026-12-31T08:35:06+00:00",
+    "regulatory": false,
+    "institutional": false,
+    "category": "event"
+  },
+  {
+    "source": "The Defiant",
+    "title": "Crypto.com Warns of Possible Exchange Data Exposure",
+    "link": "https://thedefiant.io/news/security/crypto-com-warns-of-possible-exchange-data-exposure",
+    "summary": "The company says it contacted all potentially affected Exchange customers and that their funds were never at risk.",
+    "published": "2026-12-31T08:27:06+00:00",
+    "regulatory": false,
+    "institutional": false,
+    "category": "event"
+  },
+  {
+    "source": "The Defiant",
+    "title": "Meteora Says Fees Put 3.9 Million Positions in Profit",
+    "link": "https://thedefiant.io/news/defi/meteora-says-fees-put-3-9-million-positions-in-profit",
+    "summary": "In a review of 16.9 million closed positions on the Solana protocol, 60.8% were profitable in dollar terms when fee income was counted, up from 37.6% without it.",
+    "published": "2026-12-31T08:10:16+00:00",
+    "regulatory": false,
+    "institutional": false,
+    "category": "event"
+  },
+  {
+    "source": "U.Today",
+    "title": "Zcash (ZEC) Becomes Whales' Favorite: $23 Million in 24 Hours",
+    "link": "https://u.today/zcash-zec-becomes-whales-favorite-23-million-in-24-hours",
+    "summary": "Zcash's latest rally is attracting large investors, with more than $23 million in reported exchange withdrawals as technical indicators point to a possible near-term correction.",
+    "published": "2026-12-31T08:10:00+00:00",
+    "regulatory": false,
+    "institutional": false,
+    "category": "sentiment"
+  },
+  {
+    "source": "The Defiant",
+    "title": "Most Major Altcoins Fell Less Than Bitcoin in Selloff",
+    "link": "https://thedefiant.io/news/markets/most-major-altcoins-fell-less-than-bitcoin-in-selloff",
+    "summary": "Bitcoin fell 21.5% in the 30 days through Dec. 22, when a broader 90-day gauge was below its altcoin-season threshold.",
+    "published": "2026-12-31T08:07:41+00:00",
+    "regulatory": false,
+    "institutional": false,
+    "category": "event"
+  },
+  {
+    "source": "The Defiant",
+    "title": "Arisk Links Bittensor Hack Funds to Cross-Chain Wallet Network",
+    "link": "https://thedefiant.io/news/hacks/arisk-links-bittensor-hack-funds-to-cross-chain-wallet-network",
+    "summary": "Arisk said the network spans at least 12 blockchains and tied it to 19 incidents. The transfers do not establish who controlled the wallets.",
+    "published": "2026-12-31T08:05:12+00:00",
+    "regulatory": false,
+    "institutional": false,
+    "category": "event"
+  },
+  {
+    "source": "The Block",
+    "title": "NSA issues follow-up notice flagging elliptic-curve algorithms for urgent post-quantum migration",
+    "link": "https://www.theblock.co/news/defi/2026-12-31-nsa-follow-up-notice-post-quantum-migration-458072",
+    "summary": "The agencies again called for expeditious migration to PQC with \"an increased sense of urgency and prioritization.\"",
+    "published": "2026-12-31T07:42:59+00:00",
+    "regulatory": false,
+    "institutional": false,
+    "category": "event"
+  },
+  {
+    "source": "CoinDesk",
+    "title": "U.S. agencies, led by NSA, call for urgent post-quantum upgrade as older encryption faces faster phase-out",
+    "link": "https://www.coindesk.com/markets/2026/12/31/u-s-agencies-led-by-nsa-call-for-urgent-post-quantum-upgrade-as-older-encryption-faces-faster-phase-out",
+    "summary": "Federal cyber officials flagged older encryption tools for immediate updates, including pairing-based cryptography, a method widely used across major blockchains, while cutting phase-out deadlines by years.",
+    "published": "2026-12-31T07:29:15+00:00",
+    "regulatory": false,
+    "institutional": false,
+    "category": "event"
+  },
+  {
+    "source": "The Defiant",
+    "title": "Nvidia’s SceneAnything Turns Video Into Editable 3D Scenes",
+    "link": "https://thedefiant.io/frontier/ai/nvidia-s-sceneanything-turns-video-into-editable-3d-scenes",
+    "summary": "Creators can download 100 Blender scenes and change the lighting or move objects. The release does not include the software for converting their own footage.",
+    "published": "2026-12-31T07:23:08+00:00",
+    "regulatory": false,
+    "institutional": false,
+    "category": "event"
+  },
+  {
+    "source": "The Defiant",
+    "title": "Aave Raises syrupUSDC Deposit Cap to 95 Million on Monad",
+    "link": "https://thedefiant.io/news/defi/aave-raises-syrupusdc-deposit-cap-to-95-million-on-monad",
+    "summary": "LlamaRisk found that all 20 of the reserve’s largest suppliers had debt, with a median of about $102 in liquidation-adjusted collateral for every $100 owed.",
+    "published": "2026-12-31T07:22:23+00:00",
+    "regulatory": false,
+    "institutional": false,
+    "category": "event"
+  },
+  {
+    "source": "The Defiant",
+    "title": "South Korea Proposes Letting Courts Check Debtors’ Crypto",
+    "link": "https://thedefiant.io/news/regulation/south-korea-proposes-letting-courts-check-debtors-crypto",
+    "summary": "The draft sets no minimum value for crypto holdings. Cash deposits would qualify at 500,000 won per account, and public comments are open until Feb. 10.",
+    "published": "2026-12-31T07:21:18+00:00",
+    "regulatory": false,
+    "institutional": false,
+    "category": "event"
+  },
+  {
+    "source": "NewsBTC",
+    "title": "Starknet Price Jumps 31%, Zcash Reclaims $1,000 After Seven Weeks",
+    "link": "https://www.newsbtc.com/altcoin-news/starknet-price-rally-zcash-1000/",
+    "summary": "Zcash cleared $1,000 first. Starknet held 8 cents longer. Buyers who waited for those two prices saw almost the same return by 07:00 UTC.",
+    "published": "2026-12-31T07:20:24+00:00",
+    "regulatory": false,
+    "institutional": false,
+    "category": "event"
+  },
+  {
+    "source": "The Defiant",
+    "title": "Bitcoin Wallet Bither to End Support on Jan. 1",
+    "link": "https://thedefiant.io/news/infrastructure/bitcoin-wallet-bither-to-end-support-on-jan-1",
+    "summary": "Installed copies can still be used, but Bither says users should back up their recovery credentials and move their bitcoin to another wallet.",
+    "published": "2026-12-31T07:18:57+00:00",
+    "regulatory": false,
+    "institutional": false,
+    "category": "event"
+  },
+  {
+    "source": "CryptoSlate",
+    "title": "Aave expands a lending market where its 20 largest suppliers all carry debt",
+    "link": "https://cryptoslate.com/aave-expands-a-lending-market-where-its-20-largest-suppliers-all-carry-debt/",
+    "summary": "LlamaRisk found all 20 largest suppliers carried debt, with a median health factor equivalent to $102 in adjusted collateral per $100 owed. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+    "published": "2026-12-31T07:10:27+00:00",
+    "regulatory": false,
+    "institutional": false,
+    "category": "event"
+  },
+  {
+    "source": "The Defiant",
+    "title": "SlowMist Reports $143.7K Exploit of FlashMall Trading Vault",
+    "link": "https://thedefiant.io/news/hacks/slowmist-reports-143-7k-exploit-of-flashmall-trading-vault",
+    "summary": "Onchain records show the BNB Smart Chain vault was left with no MUSD or MAI to cover user withdrawals.",
+    "published": "2026-12-31T07:08:27+00:00",
+    "regulatory": false,
+    "institutional": false,
+    "category": "event"
+  },
+  {
+    "source": "The Defiant",
+    "title": "OpenSSH 10.7 Ships After a Nearly 12-Week Commit Surge",
+    "link": "https://thedefiant.io/frontier/ai/openssh-10-7-ships-after-a-nearly-12-week-commit-surge",
+    "summary": "Maintainers credit bug reports from the community and Anthropic’s AI scanner. They plan to release fixes more often for now.",
+    "published": "2026-12-31T07:07:39+00:00",
+    "regulatory": false,
+    "institutional": false,
+    "category": "sentiment"
+  },
+  {
+    "source": "CryptoPotato",
+    "title": "Bitcoin Reclaims $51K After Waystone Compromise: But Is the Security Threat Really Over?",
+    "link": "https://cryptopotato.com/bitcoin-reclaims-51k-after-waystone-compromise-but-is-the-security-threat-really-over/",
+    "summary": "The three BIPs are unmerged drafts with no deployment parameters, and the authors still recommend against relying on standalone secp256k1.",
+    "published": "2026-12-31T07:02:05+00:00",
+    "regulatory": false,
+    "institutional": false,
+    "category": "sentiment"
+  },
+  {
+    "source": "U.Today",
+    "title": "Bitcoin Gets Double Boost From NSA and Developers",
+    "link": "https://u.today/bitcoin-gets-double-boost-from-nsa-and-developers",
+    "summary": "Bitcoin has surged past $51,000 after updated NSA guidance and a breakthrough among developers helped ease quantum computing fears, according to Bitwise President Teddy Fusaro.",
+    "published": "2026-12-31T06:22:06+00:00",
+    "regulatory": false,
+    "institutional": true,
+    "category": "sentiment"
+  },
+  {
+    "source": "The Defiant",
+    "title": "Costlier Debt Could Squeeze AI Data Center Developers",
+    "link": "https://thedefiant.io/frontier/infrastructure/costlier-debt-could-squeeze-ai-data-center-developers",
+    "summary": "On $10 million of debt per megawatt, a 1.5-percentage-point rise in borrowing costs would absorb about 40% of the gap between VanEck’s first- and second-half 2026 lease averages.",
+    "published": "2026-12-31T05:34:13+00:00",
+    "regulatory": false,
+    "institutional": false,
+    "category": "event"
+  },
+  {
+    "source": "The Defiant",
+    "title": "Corallo Backs Bitcoin Draft’s Standalone Signing Option",
+    "link": "https://thedefiant.io/news/security/corallo-backs-bitcoin-draft-s-standalone-signing-option",
+    "summary": "The Dec. 30 Waystone revision would allow standalone secp256k1 signatures in a proposed new Bitcoin output type, Pay to Merkle Root. Existing output types would stay unchanged.",
+    "published": "2026-12-31T05:34:13+00:00",
+    "regulatory": false,
+    "institutional": false,
+    "category": "event"
+  },
+  {
+    "source": "Cointelegraph",
+    "title": "Bitcoin dev stands by Waystone compromise despite NSA warning",
+    "link": "https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "Matt Corallo says new Bitcoin wallets should avoid relying solely on secp256k1, even as the revised Waystone proposal allows it as a standalone option.",
+    "published": "2026-12-31T05:09:07+00:00",
+    "regulatory": false,
+    "institutional": false,
+    "category": "event"
+  },
+  {
+    "source": "CryptoPotato",
+    "title": "This Is What’s Happening Inside the Push for Faster XRPL Transactions",
+    "link": "https://cryptopotato.com/this-is-whats-happening-inside-the-push-for-faster-xrpl-transactions/",
+    "summary": "Direct-to-validator testing exposed a timing problem, with the slowest 5% of ledgers taking at least 5.73 seconds to close.",
+    "published": "2026-12-31T04:56:21+00:00",
+    "regulatory": false,
+    "institutional": false,
+    "category": "event"
+  },
+  {
+    "source": "CryptoSlate",
+    "title": "Ethereum could go quantum-resistant while your wallet keeps accepting vulnerable signatures",
+    "link": "https://cryptoslate.com/ethereum-could-go-quantum-resistant-while-your-wallet-keeps-accepting-vulnerable-signatures/",
+    "summary": "Under an Ethereum proposal, a game could keep making purchases if the wallet still honors its session key. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+    "published": "2026-12-31T04:50:47+00:00",
+    "regulatory": false,
+    "institutional": false,
+    "category": "event"
+  },
+  {
+    "source": "CoinDesk",
+    "title": "Bitcoin jumps above $51,000, and ZEC and DASH steal the show",
+    "link": "https://www.coindesk.com/markets/2026/12/31/bitcoin-jumps-above-usd51-000-and-zec-and-dash-steal-the-show",
+    "summary": "Zcash and DASH lead the gains, even as hawkish Fed minutes lift the dollar.",
+    "published": "2026-12-31T04:39:51+00:00",
+    "regulatory": false,
+    "institutional": false,
+    "category": "event"
+  },
+  {
+    "source": "CryptoSlate",
+    "title": "Leveraged funds increased their net bearish XRP exposure to nearly 46 million tokens",
+    "link": "https://cryptoslate.com/leveraged-funds-increased-their-net-bearish-xrp-exposure-to-nearly-46-million-tokens/",
+    "summary": "Offsetting positions across contract months accounted for 63% of the increase ahead of Christmas expiry. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+    "published": "2026-12-31T02:40:28+00:00",
+    "regulatory": false,
+    "institutional": false,
+    "category": "sentiment"
+  },
+  {
+    "source": "Cointelegraph",
+    "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
+    "link": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "Bitcoin’s early Thursday rally came amid quantum-security developments and hawkish Fed minutes.",
+    "published": "2026-12-31T02:14:05+00:00",
+    "regulatory": false,
+    "institutional": false,
+    "category": "sentiment"
+  },
+  {
     "source": "CryptoSlate",
     "title": "Zcash and NEAR captured 97% of December trading among 11 new US altcoin ETFs",
     "link": "https://cryptoslate.com/zcash-and-near-captured-97-of-december-trading-among-11-new-us-altcoin-etfs/",
     "summary": "Six funds averaged less than $100,000 a day in estimated turnover across the 20 sessions CryptoSlate examined from Dec. 1 through Dec. 29. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
     "published": "2026-12-31T01:30:31+00:00",
     "regulatory": true,
-    "institutional": false,
-    "category": "event"
-  },
-  {
-    "source": "The Defiant",
-    "title": "Musk Says Grok 5 Beta Is Open to a Select Group of Users",
-    "link": "https://thedefiant.io/frontier/ai/musk-says-grok-5-beta-is-open-to-a-select-group-of-users",
-    "summary": "The test is meant to identify what still needs fixing. Grok 4.7 remains the flagship in the public API catalog.",
-    "published": "2026-12-31T01:24:50+00:00",
-    "regulatory": false,
-    "institutional": false,
-    "category": "event"
-  },
-  {
-    "source": "The Defiant",
-    "title": "Italy’s Count of Cyber Incidents With Confirmed Impact Rises More Than Tenfold",
-    "link": "https://thedefiant.io/frontier/technology/italy-s-count-of-cyber-incidents-with-confirmed-impact-rises-more-than-tenfold",
-    "summary": "The government singled out banks, energy companies and telecoms as targets of concern and urged operators to update systems and test emergency plans.",
-    "published": "2026-12-31T01:09:19+00:00",
-    "regulatory": false,
-    "institutional": false,
-    "category": "event"
-  },
-  {
-    "source": "The Defiant",
-    "title": "Chinese Banks Bring Back Manual Checks After Payment Thefts",
-    "link": "https://thedefiant.io/frontier/ai/chinese-banks-bring-back-manual-checks-after-payment-thefts",
-    "summary": "Some transfers sent straight from company software to banks now face human review. Chinese police said hackers used AI to look for weaknesses in business software.",
-    "published": "2026-12-31T00:48:10+00:00",
-    "regulatory": false,
     "institutional": false,
     "category": "event"
   },
@@ -60,20 +350,10 @@
     "category": "sentiment"
   },
   {
-    "source": "The Defiant",
-    "title": "Sri Lanka Clears EHang’s Pilotless Air Taxis for Paid Flights",
-    "link": "https://thedefiant.io/frontier/technology/sri-lanka-clears-ehang-s-pilotless-air-taxis-for-paid-flights",
-    "summary": "The regulator’s chairman bought a ticket for a flight at the award ceremony, but EHang’s planned tourist service at Sigiriya is subject to regulatory approvals.",
-    "published": "2026-12-30T23:36:35+00:00",
-    "regulatory": false,
-    "institutional": false,
-    "category": "event"
-  },
-  {
     "source": "Cointelegraph",
-    "title": "US agencies name cryptographic algorithms at risk from AI advances",
+    "title": "NSA names cryptographic algorithms at risk from AI advances",
     "link": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "summary": "Five agencies urged faster migration away from vulnerable cryptography after mathematical discoveries by AI labs.",
+    "summary": "Cryptography professor Matthew Green says the warning reinforces the urgency of Ethereum’s planned move to quantum-resistant validator signatures.",
     "published": "2026-12-30T23:26:58+00:00",
     "regulatory": false,
     "institutional": false,
@@ -150,31 +430,11 @@
     "category": "event"
   },
   {
-    "source": "The Defiant",
-    "title": "Trump Signs Law Requiring FAA Supersonic Noise Rules",
-    "link": "https://thedefiant.io/frontier/regulation/trump-signs-law-requiring-faa-supersonic-noise-rules",
-    "summary": "The FAA has two years to issue a noise-based certification rule. The longstanding US restriction on routine supersonic flights over land remains in effect.",
-    "published": "2026-12-30T22:11:03+00:00",
-    "regulatory": false,
-    "institutional": false,
-    "category": "event"
-  },
-  {
     "source": "The Block",
     "title": "‘All done behind the scenes’: Vitalik Buterin details Ethereum’s planned switch to quantum-safe wallets",
     "link": "https://www.theblock.co/news/ecosystems/2026-12-30-all-done-behind-the-scenes-vitalik-buterin-details-ethereums-planned-switch-to-quantum-safe-wallets-458064",
     "summary": "A second test network for Ethereum's forthcoming Hegota upgrade, which developers decided to split in two, went live Tuesday morning.",
     "published": "2026-12-30T22:00:42+00:00",
-    "regulatory": false,
-    "institutional": false,
-    "category": "event"
-  },
-  {
-    "source": "The Defiant",
-    "title": "Chainalysis Links Bittensor Theft to SynFutures Attack",
-    "link": "https://thedefiant.io/news/hacks/chainalysis-links-bittensor-theft-to-synfutures-attack",
-    "summary": "Ethereum records show about 7,871 ETH went to two addresses. Chainalysis says the funds came from TAO sales and were worth roughly $12.4 million.",
-    "published": "2026-12-30T21:58:31+00:00",
     "regulatory": false,
     "institutional": false,
     "category": "event"
@@ -200,61 +460,11 @@
     "category": "event"
   },
   {
-    "source": "The Defiant",
-    "title": "Riot Extends $573M Data Center Credit at Higher Cost",
-    "link": "https://thedefiant.io/news/markets/riot-extends-573m-data-center-credit-at-higher-cost",
-    "summary": "The bitcoin miner reported $20.8 million outstanding at the end of September. The amendment moves the Rockdale facility’s maturity into 2027 without raising its borrowing limit.",
-    "published": "2026-12-30T21:42:04+00:00",
-    "regulatory": false,
-    "institutional": false,
-    "category": "event"
-  },
-  {
     "source": "CryptoSlate",
     "title": "Satoshi Nakamoto may own another $1 billion in Bitcoin and 50 BTC reveal why counting it is so difficult",
     "link": "https://cryptoslate.com/satoshi-nakamoto-may-own-another-1-billion-in-bitcoin-and-50-btc-reveal-why-counting-it-is-so-difficult/",
     "summary": "Coinbase’s Conor Grogan puts Satoshi’s unspent mining rewards 20,800 BTC above a widely used estimate. His case for leaving out one particular 50 BTC reward may matter more. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
     "published": "2026-12-30T21:40:44+00:00",
-    "regulatory": false,
-    "institutional": false,
-    "category": "event"
-  },
-  {
-    "source": "The Defiant",
-    "title": "Mazrael Says BONE Stakers Are Covered After Exploit",
-    "link": "https://thedefiant.io/news/hacks/mazrael-says-bone-stakers-are-covered-after-exploit",
-    "summary": "The Shiba Inu contributor said about 14.6 million BONE had been moved to safety. Staking withdrawals remain paused, with no restart date.",
-    "published": "2026-12-30T21:38:34+00:00",
-    "regulatory": false,
-    "institutional": false,
-    "category": "event"
-  },
-  {
-    "source": "The Defiant",
-    "title": "Tezos Weighs Dropping One of Its Two Upgrade Votes",
-    "link": "https://thedefiant.io/news/blockchains/tezos-weighs-dropping-one-of-its-two-upgrade-votes",
-    "summary": "Vienna B leads the opening round, but it still has to clear both existing approval votes before it can change the rules.",
-    "published": "2026-12-30T21:38:33+00:00",
-    "regulatory": false,
-    "institutional": false,
-    "category": "event"
-  },
-  {
-    "source": "The Defiant",
-    "title": "One Aave Position Holds About 94% of Avalanche’s USDe",
-    "link": "https://thedefiant.io/news/defi/one-aave-position-holds-about-94-of-avalanche-s-usde",
-    "summary": "Ethena’s USDe was already ahead of USDT and USDC in DefiLlama’s Dec. 23 snapshot. A single borrower has pledged about 311 million USDe as collateral on Aave V4.",
-    "published": "2026-12-30T21:37:58+00:00",
-    "regulatory": false,
-    "institutional": false,
-    "category": "event"
-  },
-  {
-    "source": "The Defiant",
-    "title": "Securitize Says Assets Are Back Above $5 Billion",
-    "link": "https://thedefiant.io/converge/tradfi-and-fintech/securitize-says-assets-are-back-above-5-billion",
-    "summary": "BlackRock’s BUIDL made up just over half of the $4.86 billion in distributed assets RWA.xyz tracked on Securitize as of Dec. 29.",
-    "published": "2026-12-30T21:12:56+00:00",
     "regulatory": false,
     "institutional": false,
     "category": "event"
@@ -290,16 +500,6 @@
     "category": "event"
   },
   {
-    "source": "The Defiant",
-    "title": "Waystone Draft Keeps Bitcoin’s Current Schnorr Option",
-    "link": "https://thedefiant.io/news/infrastructure/waystone-draft-keeps-bitcoin-s-current-schnorr-option",
-    "summary": "The Dec. 30 revision brings Waystone closer to rival Hashstone, but the two proposals still differ in how they verify and combine signatures. Waystone has not been activated.",
-    "published": "2026-12-30T20:55:41+00:00",
-    "regulatory": false,
-    "institutional": false,
-    "category": "event"
-  },
-  {
     "source": "U.Today",
     "title": "Nasdaq-Listed Solana Company Sells Another 20,408 SOL",
     "link": "https://u.today/nasdaq-listed-solana-company-sells-another-20408-sol",
@@ -330,32 +530,12 @@
     "category": "sentiment"
   },
   {
-    "source": "The Defiant",
-    "title": "vLLM Details Image and Video Serving on Google’s TPUs",
-    "link": "https://thedefiant.io/frontier/ai/vllm-details-image-and-video-serving-on-google-s-tpus",
-    "summary": "The alpha plugin has been tested on versions of FLUX, Qwen-Image, Wan and LTX-2. It supports up to eight Ironwood chips on one host.",
-    "published": "2026-12-30T20:16:39+00:00",
-    "regulatory": false,
-    "institutional": false,
-    "category": "event"
-  },
-  {
     "source": "Cointelegraph",
     "title": "Zcash nears $1K, heads for back-to-back annual gains despite crypto downturn",
     "link": "https://cointelegraph.com/news/zcash-nears-1k-back-to-back-annual-gains-despite-crypto-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "summary": "Zcash’s native token ZEC is up more than 80% this year as ETF inflows exceed $260 million and developers work to improve network security.",
     "published": "2026-12-30T20:04:25+00:00",
     "regulatory": true,
-    "institutional": false,
-    "category": "event"
-  },
-  {
-    "source": "The Defiant",
-    "title": "Why OpenAI’s IPO Tax Boost Could Come Later",
-    "link": "https://thedefiant.io/frontier/ai/why-openai-s-ipo-tax-boost-could-come-later",
-    "summary": "California estimated that Anthropic’s IPO added about $1 billion to November withholding. The timing of OpenAI’s tax boost may depend on how its older employee awards are handled.",
-    "published": "2026-12-30T19:41:53+00:00",
-    "regulatory": false,
     "institutional": false,
     "category": "event"
   },
@@ -385,16 +565,6 @@
     "link": "https://www.newsbtc.com/altcoin-news/pepe-price-prediction-2027-million-tokens/",
     "summary": "One PEPE pool traded $100 million in a day. By December, traders struggled to hold $4.30 per million tokens. Here are the levels to watch in 2027.",
     "published": "2026-12-30T19:26:53+00:00",
-    "regulatory": false,
-    "institutional": false,
-    "category": "event"
-  },
-  {
-    "source": "The Defiant",
-    "title": "Baseten Opens Applications for Security AI Program",
-    "link": "https://thedefiant.io/frontier/ai/baseten-opens-applications-for-security-ai-program",
-    "summary": "Baseten says approved teams will get hosted access to four tuned models in early 2027. By default, it will withhold responses Goodfire flags for possible misuse.",
-    "published": "2026-12-30T19:26:38+00:00",
     "regulatory": false,
     "institutional": false,
     "category": "event"
@@ -530,16 +700,6 @@
     "category": "event"
   },
   {
-    "source": "CryptoSlate",
-    "title": "Why a Bitcoin block with 10 fewer transactions took up over twice the space",
-    "link": "https://cryptoslate.com/why-a-bitcoin-block-with-10-fewer-transactions-took-up-over-twice-the-space/",
-    "summary": "Mempool.space data shows nine transactions alone used about 68% of the later block’s capacity, a clue for senders weighing fees. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-    "published": "2026-12-30T17:00:50+00:00",
-    "regulatory": false,
-    "institutional": false,
-    "category": "event"
-  },
-  {
     "source": "U.Today",
     "title": "Shiba Inu (SHIB) Attacker Drains 730,000 BONE, Sells Most of It for Just 2 ETH",
     "link": "https://u.today/shiba-inu-shib-attacker-drains-730000-bone-sells-most-of-it-for-just-2-eth",
@@ -605,16 +765,6 @@
     "link": "https://www.newsbtc.com/altcoin-news/zcash-price-2027-short-squeeze/",
     "summary": "Zcash jumped 47% from its December 22 low in a week. Spot volume, network fees and short liquidations help test a $1,150 forecast for 2027.",
     "published": "2026-12-30T16:08:03+00:00",
-    "regulatory": false,
-    "institutional": false,
-    "category": "sentiment"
-  },
-  {
-    "source": "CryptoSlate",
-    "title": "Bitcoin’s 30-minute rally beat every two-hour net move after Fed minutes this year",
-    "link": "https://cryptoslate.com/bitcoins-30-minute-rally-beat-every-two-hour-net-move-after-fed-minutes-this-year/",
-    "summary": "On six of seven release days, Bitcoin traded in a wider range in the two hours before publication than in the two hours afterward. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-    "published": "2026-12-30T16:00:51+00:00",
     "regulatory": false,
     "institutional": false,
     "category": "sentiment"
@@ -700,16 +850,6 @@
     "category": "event"
   },
   {
-    "source": "CryptoSlate",
-    "title": "Kraken struggles to restore bank transfers across Brazil, Mexico and Argentina",
-    "link": "https://cryptoslate.com/kraken-struggles-to-restore-bank-transfers-across-brazil-mexico-and-argentina/",
-    "summary": "Kraken’s Dec. 29 update left restoration unconfirmed, and the exchange says accounts supporting Argentine pesos have no backup funding method. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-    "published": "2026-12-30T15:00:00+00:00",
-    "regulatory": false,
-    "institutional": false,
-    "category": "event"
-  },
-  {
     "source": "The Block",
     "title": "Satoshi’s estimated Bitcoin fortune exceeds public trackers by $1 billion, Coinbase director says",
     "link": "https://www.theblock.co/news/ecosystems/2026-12-30-satoshis-estimated-bitcoin-fortune-exceeds-public-trackers-by-1-billion-coinbase-director-says-458033",
@@ -785,16 +925,6 @@
     "link": "https://cointelegraph.com/news/us-judge-cftc-stock-perpetual-coinbase-bitnomial-kalshi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "summary": "CFTC Chairman Michael Selig said the agency plans to appeal the ruling, which affects contracts on Coinbase, Bitnomial and Kalshi.",
     "published": "2026-12-30T13:07:52+00:00",
-    "regulatory": false,
-    "institutional": false,
-    "category": "event"
-  },
-  {
-    "source": "Cointelegraph",
-    "title": "Would Bitcoin survive a zombie apocalypse? Big Questions",
-    "link": "https://cointelegraph.com/magazine/would-bitcoin-survive-a-zombie-apocalypse-big-questions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "summary": "The Bitcoin network has seen a near 100% uptime since it launched, and its advocates say not even a zombie apocalypse could bring it down",
-    "published": "2026-12-30T13:03:00+00:00",
     "regulatory": false,
     "institutional": false,
     "category": "event"
@@ -880,36 +1010,6 @@
     "category": "event"
   },
   {
-    "source": "Cointelegraph",
-    "title": "Coinbase exec links another $1B in Bitcoin to Satoshi Nakamoto",
-    "link": "https://cointelegraph.com/news/satoshi-nakamoto-extra-20800-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "summary": "Coinbase director Conor Grogan analyzed Bitcoin’s earliest mining activity and identified another 20,800 BTC potentially belonging to Satoshi Nakamoto.",
-    "published": "2026-12-30T11:44:23+00:00",
-    "regulatory": false,
-    "institutional": false,
-    "category": "event"
-  },
-  {
-    "source": "U.Today",
-    "title": "Ripple Ally SBI Holdings to Reward Its Investors With XRP",
-    "link": "https://u.today/ripple-ally-sbi-holdings-to-reward-its-investors-with-xrp",
-    "summary": "SBI Holdings discloses plans to distribute XRP rewards worth between ¥200 and ¥2,000 to investors holding its security token bonds, START.",
-    "published": "2026-12-30T11:39:09+00:00",
-    "regulatory": false,
-    "institutional": false,
-    "category": "event"
-  },
-  {
-    "source": "U.Today",
-    "title": "Largest Shiba Inu December Burner Revealed, It Is Not Coinbase",
-    "link": "https://u.today/largest-shiba-inu-december-burner-revealed-it-is-not-coinbase",
-    "summary": "This puts it at the top of the 30-day Shiba Inu burners ahead of Coinbase, which burned 124,041,334 SHIB.",
-    "published": "2026-12-30T11:15:43+00:00",
-    "regulatory": false,
-    "institutional": false,
-    "category": "event"
-  },
-  {
     "source": "Decrypt",
     "title": "The Year in Crypto ETFs 2026: Wall Street Built More Doors as Investors Headed for the Exits",
     "link": "https://decrypt.co/385785/year-crypto-etfs-2026-wall-street-built-more-doors-investors-head-exits",
@@ -918,26 +1018,6 @@
     "regulatory": true,
     "institutional": true,
     "category": "event"
-  },
-  {
-    "source": "Cointelegraph",
-    "title": "Three ways crypto could deepen its ties with Wall Street in 2027",
-    "link": "https://cointelegraph.com/magazine/three-ways-crypto-deepen-ties-wall-street-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "summary": "Tokenized financial assets, institutional Bitcoin investments and prediction markets emerging as new financial data tools are some of the crypto trends that may shape the sector’s adoption in 2027.",
-    "published": "2026-12-30T11:00:00+00:00",
-    "regulatory": false,
-    "institutional": false,
-    "category": "event"
-  },
-  {
-    "source": "U.Today",
-    "title": "205% XRP Ledger Surge: Payments Volume Spikes Toward 600 Million",
-    "link": "https://u.today/205-xrp-ledger-surge-payments-volume-spikes-toward-600-million",
-    "summary": "XRP’s payments volume surged 205% on December 28, reaching 651 million XRP, but weak trading volume and bearish volatility continue to raise questions about the asset’s price prospects heading into 2027.",
-    "published": "2026-12-30T10:35:00+00:00",
-    "regulatory": false,
-    "institutional": false,
-    "category": "sentiment"
   },
   {
     "source": "CoinDesk",
@@ -1080,16 +1160,6 @@
     "category": "event"
   },
   {
-    "source": "CryptoPotato",
-    "title": "Russia Turns Up the Heat on Crypto Miners With New Criminal Penalties",
-    "link": "https://cryptopotato.com/russia-turns-up-the-heat-on-crypto-miners-with-new-criminal-penalties/",
-    "summary": "Illegal crypto miners in Russia could soon pay millions in fines or face prison as Putin introduces tougher industry regulations.",
-    "published": "2026-12-30T05:12:37+00:00",
-    "regulatory": false,
-    "institutional": false,
-    "category": "event"
-  },
-  {
     "source": "CoinDesk",
     "title": "21Shares shuts dogecoin, ether and SOL ETFs as it cuts most of its U.S. lineup",
     "link": "https://www.coindesk.com/markets/2026/12/30/21shares-shuts-dogecoin-ether-and-sol-etfs-as-it-cuts-most-of-its-u-s-lineup",
@@ -1097,16 +1167,6 @@
     "published": "2026-12-30T05:04:37+00:00",
     "regulatory": true,
     "institutional": true,
-    "category": "event"
-  },
-  {
-    "source": "CoinDesk",
-    "title": "Bitcoin and gold slide as Cuba fears lift yields, ZEC jumps 7%",
-    "link": "https://www.coindesk.com/markets/2026/12/30/bitcoin-slips-under-usd48-000-with-gold-as-cuba-fears-lift-yields-zec-jumps-7",
-    "summary": "Bitcoin fell 2% and gold headed for a fourth monthly loss after worries that the U.S. strike on Cuba could turn into a long conflict pushed Treasury yields higher. ZEC bucked the slide with a 7% gain, while HYPE dropped more than 5%.",
-    "published": "2026-12-30T04:50:01+00:00",
-    "regulatory": false,
-    "institutional": false,
     "category": "event"
   },
   {
@@ -1120,31 +1180,11 @@
     "category": "event"
   },
   {
-    "source": "NewsBTC",
-    "title": "Why South Korea Blocked Naver’s $11 Billion Upbit Deal",
-    "link": "https://www.newsbtc.com/crypto-news/naver-upbit-deal-blocked/",
-    "summary": "A 500 won reward could cover the fee on a 1 million won Bitcoin trade. South Korea’s regulator saw a risk in linking Upbit to 28 million Naver Pay point holders.",
-    "published": "2026-12-30T03:44:29+00:00",
-    "regulatory": false,
-    "institutional": false,
-    "category": "event"
-  },
-  {
     "source": "The Block",
     "title": "Massachusetts judge holds firm, denies Kalshi’s bid to dismiss state’s sports betting lawsuit",
     "link": "https://www.theblock.co/news/regulation/2026-12-29-massachusetts-judge-firm-denies-kalshis-bid-dismiss-states-sports-betting-lawsuit-458013",
     "summary": "A judge denied Kalshi’s motion to dismiss the state’s complaint, which alleges the platform illegally offered sports betting.",
     "published": "2026-12-30T01:07:39+00:00",
-    "regulatory": false,
-    "institutional": false,
-    "category": "event"
-  },
-  {
-    "source": "CryptoPotato",
-    "title": "From CATFI to KIMCHI: Crypto Influencer ‘Etherfather’ Faces Another Fraud Indictment",
-    "link": "https://cryptopotato.com/from-catfi-to-kimchi-crypto-influencer-etherfather-faces-another-fraud-indictment/",
-    "summary": "\"Etherfather\" is facing another courtroom battle, this time over KIMCHI coin, following his four-year prison sentence in the CATFI case.",
-    "published": "2026-12-29T22:50:57+00:00",
     "regulatory": false,
     "institutional": false,
     "category": "event"
@@ -1158,16 +1198,6 @@
     "regulatory": false,
     "institutional": false,
     "category": "sentiment"
-  },
-  {
-    "source": "CryptoPotato",
-    "title": "Free ChatGPT on X? Read This Before You Click Unlock",
-    "link": "https://cryptopotato.com/free-chatgpt-on-x-read-this-before-you-click-unlock/",
-    "summary": "Referral links reportedly send visitors to crypto exchanges, crypto cards, and trading bots, while other posts push casino sign-ups directly.",
-    "published": "2026-12-29T21:01:15+00:00",
-    "regulatory": false,
-    "institutional": false,
-    "category": "event"
   },
   {
     "source": "Decrypt",
@@ -1215,16 +1245,6 @@
     "link": "https://decrypt.co/385760/kazakhstan-bitcoin-mining-state-crypto-reserve",
     "summary": "Under Kazakhstan's new \"strategic mining\" program, investors who build unsubsidized data centers hand 10% of the Bitcoin they mine to the state—deepening the country's year-long push to build a national crypto reserve.",
     "published": "2026-12-29T19:16:03+00:00",
-    "regulatory": false,
-    "institutional": false,
-    "category": "event"
-  },
-  {
-    "source": "CoinDesk",
-    "title": "Judge blocks U.S. approval of single-stock bets on Kalshi, Coinbase and Bitnomial",
-    "link": "https://www.coindesk.com/policy/2026/12/29/judge-blocks-u-s-approval-of-single-stock-bets-on-kalshi-coinbase-and-bitnomial",
-    "summary": "A Wall Street group whose members include Cboe and Citadel Securities won a preliminary injunction after Kalshi recorded $10.75 billion in trading volume in November.",
-    "published": "2026-12-29T19:11:41+00:00",
     "regulatory": false,
     "institutional": false,
     "category": "event"
@@ -1325,26 +1345,6 @@
     "link": "https://www.theblock.co/news/regulation/2026-12-29-south-korea-ease-regulations-promote-blockchain-457955",
     "summary": "South Korea's Fair Trade Commission also announced plans to allow liquidity providers to reduce concentration in large crypto exchanges.",
     "published": "2026-12-29T08:12:31+00:00",
-    "regulatory": false,
-    "institutional": false,
-    "category": "event"
-  },
-  {
-    "source": "The Block",
-    "title": "Putin signs law imposing up to five years in prison for illegal crypto mining",
-    "link": "https://www.theblock.co/news/regulation/2026-12-28-putin-signs-law-illegal-crypto-mining-457944",
-    "summary": "The law criminalizes illegal mining and unregistered mining infrastructure operations, with prison terms for aggravated offenses.",
-    "published": "2026-12-29T04:36:52+00:00",
-    "regulatory": false,
-    "institutional": false,
-    "category": "event"
-  },
-  {
-    "source": "The Block",
-    "title": "Vietnam grants SCEX its first crypto exchange license as regulated market takes shape",
-    "link": "https://www.theblock.co/news/regulation/2026-12-28-vietnam-grants-scex-first-crypto-exchange-license-regulated-market-takes-shape-457936",
-    "summary": "Vietnam has licensed its first cryptocurrency exchange, approving Sacom Crypto Asset Exchange (SCEX), the company announced Monday.",
-    "published": "2026-12-28T18:45:16+00:00",
     "regulatory": false,
     "institutional": false,
     "category": "event"
