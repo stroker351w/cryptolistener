@@ -1,74 +1,74 @@
 {
-  "fetched_at": "2027-01-02T03:21:08.195709+00:00",
+  "fetched_at": "2027-01-02T11:20:27.423457+00:00",
   "coins": [
     {
       "symbol": "BTC",
       "name": "Bitcoin",
-      "price": 47162,
-      "change_24h": -4.28488,
+      "price": 47145,
+      "change_24h": -4.89871,
       "market_cap_rank": 1
     },
     {
       "symbol": "ETH",
       "name": "Ethereum",
-      "price": 1542.38,
-      "change_24h": -3.15591,
+      "price": 1527.81,
+      "change_24h": -5.63929,
       "market_cap_rank": 2
     },
     {
       "symbol": "BNB",
       "name": "BNB",
-      "price": 447.97,
-      "change_24h": -3.5678,
+      "price": 449.57,
+      "change_24h": -3.10572,
       "market_cap_rank": 3
     },
     {
       "symbol": "XRP",
       "name": "XRP",
-      "price": 0.721303,
-      "change_24h": -2.75755,
+      "price": 0.719914,
+      "change_24h": -4.17057,
       "market_cap_rank": 4
     },
     {
       "symbol": "SOL",
       "name": "Solana",
-      "price": 57.84,
-      "change_24h": -3.57345,
+      "price": 57.7,
+      "change_24h": -5.30762,
       "market_cap_rank": 5
     },
     {
       "symbol": "TRX",
       "name": "TRON",
-      "price": 0.283934,
-      "change_24h": -0.76571,
+      "price": 0.283027,
+      "change_24h": -1.42445,
       "market_cap_rank": 6
-    },
-    {
-      "symbol": "ZEC",
-      "name": "Zcash",
-      "price": 953.6,
-      "change_24h": -5.11504,
-      "market_cap_rank": 7
     },
     {
       "symbol": "HYPE",
       "name": "Hyperliquid",
-      "price": 68.62,
-      "change_24h": -2.48214,
+      "price": 68.14,
+      "change_24h": -4.96109,
+      "market_cap_rank": 7
+    },
+    {
+      "symbol": "ZEC",
+      "name": "Zcash",
+      "price": 912.71,
+      "change_24h": -11.39659,
       "market_cap_rank": 8
     },
     {
       "symbol": "LEO",
       "name": "LEO Token",
-      "price": 8.98,
-      "change_24h": -0.99796,
+      "price": 9.02,
+      "change_24h": -0.8657,
       "market_cap_rank": 9
     },
     {
       "symbol": "XMR",
       "name": "Monero",
-      "price": 385.5,
-      "change_24h": -3.48835,
+      "price": 388.5,
+      "change_24h": -3.21964,
       "market_cap_rank": 10
     }
   ]
